@@ -9,36 +9,6 @@
       "portfolio": "https://ugcstesantos.github.io/"
     }
   },
-  "numeros": [
-    {
-      "valor": "+200",
-      "rotulo": "conteúdos entregues"
-    },
-    {
-      "valor": "+50",
-      "rotulo": "marcas atendidas"
-    },
-    {
-      "valor": "244 mil",
-      "rotulo": "views no melhor reels"
-    }
-  ],
-  "marcas_atendidas": [
-    "Perplexity",
-    "Banco Inter",
-    "OLX",
-    "Webmotors",
-    "Brinox",
-    "Rasco",
-    "Minimal Club",
-    "Pacer",
-    "Kevland",
-    "Confit",
-    "Nutrado",
-    "Rap10",
-    "Shell Box",
-    "Coza"
-  ],
   "precos": {
     "gabriel": [
       {
@@ -153,9 +123,6 @@
       "slug": "insider",
       "marca": "Insider",
       "para_quem": "gabriel",
-      "creators": [
-        "gabriel"
-      ],
       "tabela": "gabriel",
       "validade": "11/12/2026",
       "titulo": "Insider na rotina de quem <em>não para</em>",
@@ -167,7 +134,8 @@
           "referencia": {
             "marca": "Minimal Club",
             "titulo": "Parei de comprar camiseta barata",
-            "youtube": "iLZZp6H5Q8w"
+            "youtube": "iLZZp6H5Q8w",
+            "creator": "gabriel"
           }
         },
         {
@@ -176,7 +144,8 @@
           "referencia": {
             "marca": "Pacer",
             "titulo": "Look completo para correr",
-            "youtube": "F2XzYBlR3no"
+            "youtube": "F2XzYBlR3no",
+            "creator": "gabriel"
           }
         },
         {
@@ -185,18 +154,19 @@
           "referencia": {
             "marca": "Kevland",
             "titulo": "Cueca para treino",
-            "youtube": "xBr6V0CjE-Q"
+            "youtube": "xBr6V0CjE-Q",
+            "creator": "gabriel"
           }
         }
-      ]
+      ],
+      "logo": "logo.svg",
+      "cor_marca": "#ffffff",
+      "contato_nome": "Rafael"
     },
     {
       "slug": "soldiers",
       "marca": "Soldiers Nutrition",
       "para_quem": "gabriel",
-      "creators": [
-        "gabriel"
-      ],
       "tabela": "gabriel",
       "validade": "11/12/2026",
       "titulo": "Soldiers na rotina de um <em>pai atleta</em>",
@@ -208,7 +178,8 @@
           "referencia": {
             "marca": "Confit Suplementos",
             "titulo": "Pré-treino para os dias pesados",
-            "youtube": "1e2y9DR7YrY"
+            "youtube": "1e2y9DR7YrY",
+            "creator": "gabriel"
           }
         },
         {
@@ -217,7 +188,8 @@
           "referencia": {
             "marca": "Nutrado",
             "titulo": "Suplementação na rotina",
-            "youtube": "6zc-LsDemq8"
+            "youtube": "6zc-LsDemq8",
+            "creator": "gabriel"
           }
         },
         {
@@ -226,18 +198,18 @@
           "referencia": {
             "marca": "AllNutri",
             "titulo": "Lanche especial para os filhos",
-            "youtube": "e0_ei6Qbof0"
+            "youtube": "e0_ei6Qbof0",
+            "creator": "gabriel"
           }
         }
-      ]
+      ],
+      "logo": "https://soldiersnutrition.com.br/cdn/shop/files/Layer_1-2.png?width=400",
+      "cor_marca": "#00A650"
     },
     {
       "slug": "vitafor",
       "marca": "Vitafor",
       "para_quem": "gabriel",
-      "creators": [
-        "gabriel"
-      ],
       "tabela": "gabriel",
       "validade": "11/12/2026",
       "titulo": "Vitafor na preparação de um <em>pai atleta</em>",
@@ -249,7 +221,8 @@
           "referencia": {
             "marca": "Pacer",
             "titulo": "Look completo para correr",
-            "youtube": "F2XzYBlR3no"
+            "youtube": "F2XzYBlR3no",
+            "creator": "gabriel"
           }
         },
         {
@@ -258,7 +231,8 @@
           "referencia": {
             "marca": "Confit Suplementos",
             "titulo": "Suplementos para cada objetivo",
-            "youtube": "BVP84G2giDo"
+            "youtube": "BVP84G2giDo",
+            "creator": "gabriel"
           }
         },
         {
@@ -267,19 +241,19 @@
           "referencia": {
             "marca": "AllNutri",
             "titulo": "Lanche especial para os filhos",
-            "youtube": "e0_ei6Qbof0"
+            "youtube": "e0_ei6Qbof0",
+            "creator": "gabriel"
           }
         }
-      ]
+      ],
+      "logo": "logo.svg",
+      "logo_original": true,
+      "cor_marca": "#AD2624"
     },
     {
       "slug": "probiotica",
       "marca": "Probiótica",
       "para_quem": "dupla",
-      "creators": [
-        "gabriel",
-        "stephany"
-      ],
       "tabela": "dupla",
       "validade": "11/12/2026",
       "titulo": "Probiótica no treino de um <em>casal que não para</em>",
@@ -291,16 +265,18 @@
           "referencia": {
             "marca": "Baduca Natação",
             "titulo": "Aula de natação com professor",
-            "youtube": "dGPypfjNCBM"
+            "youtube": "dGPypfjNCBM",
+            "creator": "gabriel"
           }
         },
         {
           "titulo": "Casal no WOD: pré e pós-treino",
           "descricao": "Ele e ela no box, cada um mostrando o seu momento de suplementar. Dois pontos de vista no mesmo vídeo, que funciona para os dois públicos nos anúncios.",
           "referencia": {
-            "marca": "Confit Suplementos",
-            "titulo": "Pré-treino para os dias pesados",
-            "youtube": "1e2y9DR7YrY"
+            "marca": "Strongest Supplements",
+            "titulo": "Treino com energia compartilhada",
+            "youtube": "Ae_DrkoeIjg",
+            "creator": "stephany"
           }
         },
         {
@@ -309,19 +285,18 @@
           "referencia": {
             "marca": "Nutrado",
             "titulo": "Suplementação na rotina",
-            "youtube": "6zc-LsDemq8"
+            "youtube": "6zc-LsDemq8",
+            "creator": "gabriel"
           }
         }
-      ]
+      ],
+      "logo": "https://cdn-retailhub.com/retail-hub/b8bdd38f-1152-4875-a9e9-83e01967c536.svg",
+      "cor_marca": "#0A1FE9"
     },
     {
       "slug": "souly",
       "marca": "Souly",
       "para_quem": "dupla",
-      "creators": [
-        "gabriel",
-        "stephany"
-      ],
       "tabela": "dupla",
       "validade": "11/12/2026",
       "titulo": "Souly na cozinha de uma <em>família que treina</em>",
@@ -333,16 +308,18 @@
           "referencia": {
             "marca": "Rasco",
             "titulo": "Receita de frango",
-            "youtube": "XJ1BWWTj4yY"
+            "youtube": "XJ1BWWTj4yY",
+            "creator": "gabriel"
           }
         },
         {
           "titulo": "O shot da manhã antes do box",
           "descricao": "Ela mostra o ritual da manhã com Souly antes do treino. Formato de rotina, curto e direto, que conversa com quem busca bem-estar.",
           "referencia": {
-            "marca": "Microdose Life",
-            "titulo": "Cogumelo Cordyceps",
-            "youtube": "9xvxPgVkfPM"
+            "marca": "Akmos",
+            "titulo": "Cuidado que começa de dentro",
+            "youtube": "s43TG2DlkMk",
+            "creator": "stephany"
           }
         },
         {
@@ -351,19 +328,18 @@
           "referencia": {
             "marca": "AllNutri",
             "titulo": "Lanche especial para os filhos",
-            "youtube": "e0_ei6Qbof0"
+            "youtube": "e0_ei6Qbof0",
+            "creator": "gabriel"
           }
         }
-      ]
+      ],
+      "logo": "https://acdn-us.mitiendanube.com/stores/003/284/631/themes/common/logo-666142165-1686147558-dfc356e5c359450cb6461087f12897891686147558-320-0.webp",
+      "cor_marca": "#7A9A1A"
     },
     {
       "slug": "growth",
       "marca": "Growth Supplements",
       "para_quem": "dupla",
-      "creators": [
-        "gabriel",
-        "stephany"
-      ],
       "tabela": "dupla",
       "validade": "11/12/2026",
       "titulo": "Growth na rotina de uma <em>família de atletas</em>",
@@ -373,9 +349,10 @@
           "titulo": "Kit Growth de presente de Natal",
           "descricao": "Um troca com o outro um kit Growth de presente e já usa no treino do dia seguinte. Gancho de presente para quem treina, ideal para dezembro.",
           "referencia": {
-            "marca": "Confit Suplementos",
-            "titulo": "Suplementos para cada objetivo",
-            "youtube": "BVP84G2giDo"
+            "marca": "MOVE",
+            "titulo": "Presente de Dia das Mães",
+            "youtube": "_lFoq8jQJjk",
+            "creator": "stephany"
           }
         },
         {
@@ -384,7 +361,8 @@
           "referencia": {
             "marca": "Pacer",
             "titulo": "Look completo para correr",
-            "youtube": "F2XzYBlR3no"
+            "youtube": "F2XzYBlR3no",
+            "creator": "gabriel"
           }
         },
         {
@@ -393,10 +371,132 @@
           "referencia": {
             "marca": "Cross Caraguá",
             "titulo": "Dia de treino com os filhos",
-            "youtube": "J9BgrTvQS5s"
+            "youtube": "J9BgrTvQS5s",
+            "creator": "gabriel"
           }
         }
+      ],
+      "logo": "https://www.gsuplementos.com.br/_nuxt/img/logo.b3d268e.svg",
+      "cor_marca": "#009EDF"
+    }
+  ],
+  "whatsapp": {
+    "numero": "5511976311538",
+    "exibir": "WhatsApp (11) 97631-1538",
+    "email": "ugcgabrielcardoso@gmail.com"
+  },
+  "por_tema": {
+    "gabriel": {
+      "nome": "Gabriel Cardoso",
+      "creators": [
+        "gabriel"
+      ],
+      "og_foto": "foto-capa.jpg",
+      "numeros": [
+        {
+          "valor": "+200",
+          "rotulo": "conteúdos entregues"
+        },
+        {
+          "valor": "+50",
+          "rotulo": "marcas atendidas"
+        },
+        {
+          "valor": "244 mil",
+          "rotulo": "views no melhor reels"
+        }
+      ],
+      "marcas": [
+        "Perplexity",
+        "Banco Inter",
+        "OLX",
+        "Webmotors",
+        "Brinox",
+        "Rasco",
+        "Minimal Club",
+        "Pacer",
+        "Kevland",
+        "Confit",
+        "Nutrado",
+        "Rap10",
+        "Shell Box",
+        "Coza"
+      ]
+    },
+    "stephany": {
+      "nome": "Stephany Santos",
+      "creators": [
+        "stephany"
+      ],
+      "og_foto": "steph-capa.jpg",
+      "numeros": [
+        {
+          "valor": "+100",
+          "rotulo": "vídeos entregues"
+        },
+        {
+          "valor": "+90",
+          "rotulo": "marcas atendidas"
+        },
+        {
+          "valor": "1,6 mi",
+          "rotulo": "views no maior vídeo"
+        }
+      ],
+      "marcas": [
+        "Pink Perfect",
+        "L'Oréal Paris",
+        "Under Armour",
+        "Dove",
+        "Sallve",
+        "Magalu",
+        "Eudora",
+        "ALLBRVE",
+        "TNC",
+        "Kaisan",
+        "Dermage",
+        "Lojão do Brás",
+        "Toda Up",
+        "Akmos"
+      ]
+    },
+    "dupla": {
+      "nome": "Gabriel & Stephany",
+      "creators": [
+        "gabriel",
+        "stephany"
+      ],
+      "og_foto": "foto-capa.jpg",
+      "numeros": [
+        {
+          "valor": "+300",
+          "rotulo": "conteúdos entregues"
+        },
+        {
+          "valor": "2",
+          "rotulo": "creators, 1 família que treina"
+        },
+        {
+          "valor": "1,6 mi",
+          "rotulo": "views no maior vídeo"
+        }
+      ],
+      "marcas": [
+        "Perplexity",
+        "L'Oréal Paris",
+        "Under Armour",
+        "Banco Inter",
+        "Dove",
+        "Magalu",
+        "OLX",
+        "Brinox",
+        "Rasco",
+        "Sallve",
+        "ALLBRVE",
+        "Confit",
+        "Pink Perfect",
+        "Minimal Club"
       ]
     }
-  ]
+  }
 }
