@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Proposta UGC · Insider × Gabriel Cardoso</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@800;900&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --preto:#0e0e0e; --carvao:#171717; --linha:#2a2a2a; --ouro:#D4AF37; --ouro-2:#f0d77b; --texto:#f2f2f2; --suave:#a9a9a9; --t:"Archivo","Arial Black",sans-serif; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
+  body { background:var(--preto); color:var(--texto); font:400 16px/1.6 Montserrat,system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
+  a { color:inherit; }
+  .wrap { width:min(1080px,100% - 40px); margin-inline:auto; }
+  section { padding:72px 0; border-top:1px solid var(--linha); }
+  .rotulo { color:var(--ouro); font-weight:700; letter-spacing:.18em; text-transform:uppercase; font-size:.75rem; margin-bottom:12px; }
+  h1,h2 { font-family:var(--t); font-weight:900; line-height:1.05; letter-spacing:-.01em; }
+  h1 { font-size:clamp(2.3rem,6vw,4.2rem); }
+  h2 { font-size:clamp(1.8rem,4vw,2.8rem); margin-bottom:14px; }
+  em { font-style:normal; color:var(--ouro); }
+  .intro { color:var(--suave); max-width:640px; }
+  /* capa */
+  .capa { padding:56px 0 64px; border:0; }
+  .capa-grid { display:grid; grid-template-columns:1.3fr .9fr; gap:48px; align-items:center; }
+  .capa p.lead { font-size:1.12rem; color:#d9d9d9; margin:20px 0 28px; max-width:560px; }
+  .capa img { width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:20px; border:1px solid var(--linha); }
+  .numeros { display:flex; gap:32px; flex-wrap:wrap; margin-top:32px; }
+  .numeros strong { display:block; font-family:var(--t); font-size:1.9rem; color:var(--ouro); line-height:1; }
+  .numeros span { font-size:.82rem; color:var(--suave); font-weight:600; }
+  .btn { display:inline-flex; align-items:center; gap:10px; background:var(--ouro); color:#111; font-weight:700; padding:15px 26px; border-radius:999px; text-decoration:none; transition:transform .2s, background .2s; }
+  .btn:hover { transform:translateY(-2px); background:var(--ouro-2); }
+  .btn-sec { display:inline-block; border:1.5px solid var(--ouro); color:var(--ouro); font-weight:700; padding:13px 22px; border-radius:999px; text-decoration:none; margin:6px 10px 6px 0; transition:background .2s,color .2s; }
+  .btn-sec:hover { background:var(--ouro); color:#111; }
+  /* ideias */
+  .ideias { display:grid; gap:28px; margin-top:36px; }
+  .ideia { display:grid; grid-template-columns:1fr 260px; gap:32px; align-items:center; background:var(--carvao); border:1px solid var(--linha); border-radius:20px; padding:28px; }
+  .num { font-family:var(--t); color:var(--ouro); font-size:1rem; }
+  .ideia h3 { font-family:var(--t); font-size:1.45rem; margin:6px 0 10px; line-height:1.15; }
+  .ideia p { color:#cfcfcf; }
+  .ideia .ref { margin-top:16px; color:var(--ouro); font-weight:600; font-size:.88rem; }
+  .video { width:100%; }
+  .play { position:relative; display:block; width:100%; aspect-ratio:9/16; border:0; border-radius:16px; overflow:hidden; cursor:pointer; background:#000; }
+  .play img { width:100%; height:100%; object-fit:cover; opacity:.92; transition:transform .4s, opacity .3s; }
+  .play:hover img { transform:scale(1.04); opacity:1; }
+  .play-ico { position:absolute; inset:0; margin:auto; width:64px; height:64px; border-radius:50%; background:rgba(212,175,55,.95); color:#111; display:grid; place-items:center; font-size:1.4rem; padding-left:4px; }
+  .video iframe { width:100%; aspect-ratio:9/16; border:0; border-radius:16px; display:block; background:#000; }
+  .video figcaption { font-size:.82rem; color:var(--suave); margin-top:10px; }
+  .portfolio-cta { margin-top:40px; text-align:center; }
+  .portfolio-cta p { color:var(--suave); margin-bottom:12px; }
+  /* pacotes */
+  .pacotes { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:18px; margin-top:36px; align-items:stretch; }
+  .pacote { position:relative; background:var(--carvao); border:1px solid var(--linha); border-radius:20px; padding:28px 24px; }
+  .pacote.rec { border:2px solid var(--ouro); box-shadow:0 0 0 6px rgba(212,175,55,.08); }
+  .selo { position:absolute; top:-13px; left:24px; background:var(--ouro); color:#111; font-weight:800; font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; padding:5px 12px; border-radius:999px; }
+  .pacote h3 { font-size:1.05rem; font-weight:700; color:#e6e6e6; }
+  .preco { font-family:var(--t); font-size:2.2rem; color:var(--ouro); margin:8px 0 4px; line-height:1.1; }
+  .preco small { font-family:Montserrat,sans-serif; font-size:.85rem; color:var(--suave); font-weight:600; margin-left:4px; }
+  .argumento { font-size:.85rem; color:var(--ouro-2); font-weight:600; margin-bottom:12px; }
+  .pacote ul { list-style:none; display:grid; gap:9px; margin-top:14px; }
+  .pacote li { padding-left:22px; position:relative; font-size:.92rem; color:#d6d6d6; }
+  .pacote li::before { content:"✓"; position:absolute; left:0; color:var(--ouro); font-weight:800; }
+  .validade { margin-top:26px; display:inline-block; border:1px dashed var(--ouro); color:var(--ouro-2); padding:10px 16px; border-radius:12px; font-weight:600; font-size:.92rem; }
+  .incluso { margin-top:14px; color:var(--suave); font-size:.9rem; }
+  /* como funciona */
+  .passos { display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:30px; counter-reset:p; }
+  .passo { border-top:2px solid var(--ouro); padding-top:14px; }
+  .passo::before { counter-increment:p; content:"0" counter(p); font-family:var(--t); color:var(--ouro); }
+  .passo h4 { margin:6px 0 4px; font-size:1rem; }
+  .passo p { color:var(--suave); font-size:.9rem; }
+  .marcas { color:var(--suave); font-size:.92rem; margin-top:18px; line-height:1.9; }
+  footer { padding:72px 0 90px; border-top:1px solid var(--linha); text-align:center; }
+  footer h2 { margin-bottom:12px; }
+  footer .contatos { margin-top:22px; color:var(--suave); font-size:.92rem; }
+  .flutuante { position:fixed; right:18px; bottom:18px; z-index:9; box-shadow:0 10px 30px rgba(0,0,0,.5); }
+  @media (max-width:820px) {
+    section { padding:56px 0; }
+    .capa-grid { grid-template-columns:1fr; gap:28px; }
+    .capa img { max-width:340px; aspect-ratio:1/1; }
+    .ideia { grid-template-columns:1fr; padding:22px; }
+    .ideia .video { max-width:300px; }
+    .passos { grid-template-columns:1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<section class="capa">
+  <div class="wrap capa-grid">
+    <div>
+      <p class="rotulo">Proposta UGC · Insider</p>
+      <h1>Insider na rotina de quem <em>não para</em></h1>
+      <p class="lead">Sou o Gabriel, pai de gêmeos, faço CrossFit, corro e nado. Minha rotina é o teste perfeito para roupa que precisa aguentar o dia inteiro, e é isso que quero mostrar nos vídeos da Insider.</p>
+      <a class="btn" href="#pacotes">Ver pacotes e valores ↓</a>
+      <div class="numeros"><div><strong>+200</strong><span>conteúdos entregues</span></div><div><strong>+50</strong><span>marcas atendidas</span></div><div><strong>244 mil</strong><span>views no melhor reels</span></div></div>
+    </div>
+    <img src="../foto-capa.jpg" alt="Gabriel Cardoso">
+  </div>
+</section>
+
+<section id="ideias">
+  <div class="wrap">
+    <p class="rotulo">Ideias para a Insider</p>
+    <h2>3 vídeos pensados <em>para vocês</em></h2>
+    <p class="intro">Cada ideia vem com um vídeo meu parecido, para vocês verem o estilo antes de qualquer coisa. Toque no vídeo para assistir aqui mesmo.</p>
+    <div class="ideias">
+      <article class="ideia">
+        <div class="ideia-txt">
+          <span class="num">01</span>
+          <h3>Do treino ao trabalho com a mesma camiseta</h3>
+          <p>Começo no box às 6h, levo os meninos na escola e vou trabalhar sem trocar de roupa. O vídeo mostra a peça passando pelo dia todo, com o gancho: “quanto tempo uma camiseta aguenta a rotina de um pai de gêmeos?”.</p>
+          <p class="ref">Parecido com este que já fiz:</p>
+        </div>
+        
+      <figure class="video">
+        <button class="play" data-id="iLZZp6H5Q8w" aria-label="Assistir: Parei de comprar camiseta barata">
+          <img src="https://i.ytimg.com/vi/iLZZp6H5Q8w/oar2.jpg" alt="" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/iLZZp6H5Q8w/hqdefault.jpg'">
+          <span class="play-ico" aria-hidden="true">▶</span>
+        </button>
+        <figcaption><strong>Minimal Club</strong> · Parei de comprar camiseta barata</figcaption>
+      </figure>
+      </article>
+      <article class="ideia">
+        <div class="ideia-txt">
+          <span class="num">02</span>
+          <h3>Teste real no CrossFit</h3>
+          <p>Treino pesado com a peça Insider e comparação honesta: como ela fica depois do WOD. Formato de prova, que funciona muito bem em anúncio para quem treina.</p>
+          <p class="ref">Parecido com este que já fiz:</p>
+        </div>
+        
+      <figure class="video">
+        <button class="play" data-id="F2XzYBlR3no" aria-label="Assistir: Look completo para correr">
+          <img src="https://i.ytimg.com/vi/F2XzYBlR3no/oar2.jpg" alt="" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/F2XzYBlR3no/hqdefault.jpg'">
+          <span class="play-ico" aria-hidden="true">▶</span>
+        </button>
+        <figcaption><strong>Pacer</strong> · Look completo para correr</figcaption>
+      </figure>
+      </article>
+      <article class="ideia">
+        <div class="ideia-txt">
+          <span class="num">03</span>
+          <h3>A cueca que não sobe na corrida</h3>
+          <p>Corrida na praia, natação e dia a dia. Vídeo direto ao ponto sobre conforto, com uma abertura que pega quem já passou pelo problema.</p>
+          <p class="ref">Parecido com este que já fiz:</p>
+        </div>
+        
+      <figure class="video">
+        <button class="play" data-id="xBr6V0CjE-Q" aria-label="Assistir: Cueca para treino">
+          <img src="https://i.ytimg.com/vi/xBr6V0CjE-Q/oar2.jpg" alt="" loading="lazy" onerror="this.src='https://i.ytimg.com/vi/xBr6V0CjE-Q/hqdefault.jpg'">
+          <span class="play-ico" aria-hidden="true">▶</span>
+        </button>
+        <figcaption><strong>Kevland</strong> · Cueca para treino</figcaption>
+      </figure>
+      </article></div>
+    <div class="portfolio-cta">
+      <p>Quer ver mais? Tem vídeo de esporte, culinária, moda, tecnologia e muito mais.</p>
+      <a class="btn-sec" href="https://ugcgabrielcardoso.github.io/Portfolio/" target="_blank" rel="noopener">Ver todos os trabalhos · Gabriel</a>
+    </div>
+  </div>
+</section>
+
+<section id="pacotes">
+  <div class="wrap">
+    <p class="rotulo">Pacotes e valores</p>
+    <h2>Escolha o formato que <em>cabe no plano</em> de vocês</h2>
+    <p class="intro">Todos os vídeos já incluem roteiro aprovado antes da gravação, legendas e <strong>6 meses de direito de uso em anúncios</strong>.</p>
+    <div class="pacotes">
+        <article class="pacote">
+          
+          <h3>Avulso</h3>
+          <p class="preco">R$ 250<small></small></p>
+          <p class="argumento">2 criativos para testar</p>
+          <ul><li>1 vídeo UGC</li><li>1 gancho extra (outra abertura)</li><li>6 meses de uso em anúncios</li></ul>
+        </article>
+        <article class="pacote">
+          
+          <h3>Teste</h3>
+          <p class="preco">R$ 750<small></small></p>
+          <p class="argumento">9 criativos · R$ 83 por criativo</p>
+          <ul><li>3 vídeos UGC</li><li>2 ganchos extras por vídeo</li><li>6 meses de uso em anúncios</li></ul>
+        </article>
+        <article class="pacote rec">
+          <span class="selo">Mais escolhido</span>
+          <h3>Escala</h3>
+          <p class="preco">R$ 1.250<small></small></p>
+          <p class="argumento">15 criativos e 9 meses de anúncio</p>
+          <ul><li>5 vídeos UGC</li><li>2 ganchos extras por vídeo</li><li>Versões com e sem legenda</li><li>9 meses de uso em anúncios (+3 de bônus)</li></ul>
+        </article>
+        <article class="pacote">
+          
+          <h3>Mensal</h3>
+          <p class="preco">R$ 1.000<small>/mês</small></p>
+          <p class="argumento">Criativo novo todo mês</p>
+          <ul><li>4 vídeos por mês, por 3 meses</li><li>Ideias novas a cada mês</li><li>Prioridade na entrega</li><li>6 meses de uso em anúncios</li></ul>
+        </article></div>
+    <p class="validade">Valores válidos até 11/12/2026</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="rotulo">Como funciona</p>
+    <h2>Simples do <em>começo ao fim</em></h2>
+    <div class="passos">
+      <div class="passo"><h4>Briefing</h4><p>Vocês me contam o objetivo e o produto foco.</p></div>
+      <div class="passo"><h4>Roteiro</h4><p>Mando o roteiro e só gravo depois do OK de vocês.</p></div>
+      <div class="passo"><h4>Gravação</h4><p>Produto em uso de verdade, na minha rotina.</p></div>
+      <div class="passo"><h4>Entrega</h4><p>Vídeos prontos para postar e rodar em anúncio.</p></div>
+    </div>
+    <p class="marcas"><strong style="color:var(--texto)">Marcas que já confiaram no meu trabalho:</strong> Perplexity · Banco Inter · OLX · Webmotors · Brinox · Rasco · Minimal Club · Pacer · Kevland · Confit · Nutrado · Rap10 · Shell Box · Coza</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <h2>Bora <em>fazer acontecer</em>?</h2>
+    <p class="intro" style="margin:0 auto 26px">É só me chamar no WhatsApp que a gente alinha os detalhes e começa.</p>
+    <a class="btn" href="https://wa.me/5511976311538?text=Oi%20Gabriel!%20Vi%20a%20proposta%20para%20a%20Insider%20e%20quero%20conversar." target="_blank" rel="noopener">Falar no WhatsApp</a>
+    <div style="margin-top:22px"><a class="btn-sec" href="https://ugcgabrielcardoso.github.io/Portfolio/" target="_blank" rel="noopener">Ver todos os trabalhos · Gabriel</a></div>
+    <p class="contatos">ugcgabrielcardoso@gmail.com · (11) 97631-1538 · @gab.cardos</p>
+  </div>
+</footer>
+
+<a class="btn flutuante" href="https://wa.me/5511976311538?text=Oi%20Gabriel!%20Vi%20a%20proposta%20para%20a%20Insider%20e%20quero%20conversar." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">WhatsApp</a>
+
+<script>
+  document.querySelectorAll('.play').forEach(b => b.addEventListener('click', () => {
+    const f = document.createElement('iframe');
+    f.src = 'https://www.youtube.com/embed/' + b.dataset.id + '?autoplay=1&playsinline=1&rel=0';
+    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+    f.title = b.getAttribute('aria-label');
+    b.replaceWith(f);
+  }));
+</script>
+</body>
+</html>

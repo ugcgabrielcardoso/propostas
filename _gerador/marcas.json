@@ -1,0 +1,86 @@
+{
+  "creators": {
+    "gabriel": { "nome": "Gabriel", "portfolio": "https://ugcgabrielcardoso.github.io/Portfolio/" },
+    "stephany": { "nome": "Stephany", "portfolio": "https://ugcstesantos.github.io/" }
+  },
+  "numeros": [
+    { "valor": "+200", "rotulo": "conteúdos entregues" },
+    { "valor": "+50", "rotulo": "marcas atendidas" },
+    { "valor": "244 mil", "rotulo": "views no melhor reels" }
+  ],
+  "marcas_atendidas": ["Perplexity", "Banco Inter", "OLX", "Webmotors", "Brinox", "Rasco", "Minimal Club", "Pacer", "Kevland", "Confit", "Nutrado", "Rap10", "Shell Box", "Coza"],
+  "precos": {
+    "gabriel": [
+      { "nome": "Avulso", "preco": "R$ 250", "argumento": "2 criativos para testar", "itens": ["1 vídeo UGC", "1 gancho extra (outra abertura)", "6 meses de uso em anúncios"] },
+      { "nome": "Teste", "preco": "R$ 750", "argumento": "9 criativos · R$ 83 por criativo", "itens": ["3 vídeos UGC", "2 ganchos extras por vídeo", "6 meses de uso em anúncios"] },
+      { "nome": "Escala", "preco": "R$ 1.250", "recomendado": true, "argumento": "15 criativos e 9 meses de anúncio", "itens": ["5 vídeos UGC", "2 ganchos extras por vídeo", "Versões com e sem legenda", "9 meses de uso em anúncios (+3 de bônus)"] },
+      { "nome": "Mensal", "preco": "R$ 1.000", "sufixo": "/mês", "argumento": "Criativo novo todo mês", "itens": ["4 vídeos por mês, por 3 meses", "Ideias novas a cada mês", "Prioridade na entrega", "6 meses de uso em anúncios"] }
+    ],
+    "dupla": [
+      { "nome": "Dupla 1", "preco": "R$ 700", "argumento": "Duas visões do mesmo produto", "itens": ["1 vídeo do Gabriel", "1 vídeo da Stephany", "6 meses de uso em anúncios"] },
+      { "nome": "Dupla 2", "preco": "R$ 1.350", "recomendado": true, "argumento": "4 vídeos, público masculino e feminino", "itens": ["2 vídeos do Gabriel", "2 vídeos da Stephany", "6 meses de uso em anúncios"] },
+      { "nome": "Dupla 3", "preco": "R$ 1.950", "argumento": "7 vídeos com o bônus", "itens": ["3 vídeos do Gabriel", "3 vídeos da Stephany", "1 vídeo do casal de bônus", "6 meses de uso em anúncios"] }
+    ],
+    "stephany": [
+      { "nome": "1 vídeo", "preco": "R$ 450", "itens": ["1 vídeo UGC", "6 meses de uso em anúncios"] },
+      { "nome": "2 vídeos", "preco": "R$ 850", "recomendado": true, "itens": ["2 vídeos UGC", "6 meses de uso em anúncios"] },
+      { "nome": "3 vídeos", "preco": "R$ 1.200", "itens": ["3 vídeos UGC", "6 meses de uso em anúncios"] }
+    ]
+  },
+  "marcas": [
+    {
+      "slug": "insider",
+      "marca": "Insider",
+      "para_quem": "gabriel",
+      "creators": ["gabriel"],
+      "tabela": "gabriel",
+      "validade": "11/12/2026",
+      "titulo": "Insider na rotina de quem <em>não para</em>",
+      "abertura": "Sou o Gabriel, pai de gêmeos, faço CrossFit, corro e nado. Minha rotina é o teste perfeito para roupa que precisa aguentar o dia inteiro, e é isso que quero mostrar nos vídeos da Insider.",
+      "ideias": [
+        {
+          "titulo": "Do treino ao trabalho com a mesma camiseta",
+          "descricao": "Começo no box às 6h, levo os meninos na escola e vou trabalhar sem trocar de roupa. O vídeo mostra a peça passando pelo dia todo, com o gancho: “quanto tempo uma camiseta aguenta a rotina de um pai de gêmeos?”.",
+          "referencia": { "marca": "Minimal Club", "titulo": "Parei de comprar camiseta barata", "youtube": "iLZZp6H5Q8w" }
+        },
+        {
+          "titulo": "Teste real no CrossFit",
+          "descricao": "Treino pesado com a peça Insider e comparação honesta: como ela fica depois do WOD. Formato de prova, que funciona muito bem em anúncio para quem treina.",
+          "referencia": { "marca": "Pacer", "titulo": "Look completo para correr", "youtube": "F2XzYBlR3no" }
+        },
+        {
+          "titulo": "A cueca que não sobe na corrida",
+          "descricao": "Corrida na praia, natação e dia a dia. Vídeo direto ao ponto sobre conforto, com uma abertura que pega quem já passou pelo problema.",
+          "referencia": { "marca": "Kevland", "titulo": "Cueca para treino", "youtube": "xBr6V0CjE-Q" }
+        }
+      ]
+    },
+    {
+      "slug": "soldiers",
+      "marca": "Soldiers Nutrition",
+      "para_quem": "gabriel",
+      "creators": ["gabriel"],
+      "tabela": "gabriel",
+      "validade": "11/12/2026",
+      "titulo": "Soldiers na rotina de um <em>pai atleta</em>",
+      "abertura": "Sou o Gabriel, pai de gêmeos, faço CrossFit, corro e cozinho tudo em casa. Suplemento faz parte da minha rotina de verdade, e é desse jeito que quero mostrar a Soldiers.",
+      "ideias": [
+        {
+          "titulo": "Pré-treino antes do WOD das 6h",
+          "descricao": "Acordo cedo, preparo o pré-treino e vou para o box. O vídeo mostra o antes e o depois do treino, com gancho para quem treina cedo e precisa render.",
+          "referencia": { "marca": "Confit Suplementos", "titulo": "Pré-treino para os dias pesados", "youtube": "1e2y9DR7YrY" }
+        },
+        {
+          "titulo": "Minha suplementação em 30 segundos",
+          "descricao": "O que eu tomo e quando, de forma rápida e prática. Formato que segura a atenção e apresenta mais de um produto da linha.",
+          "referencia": { "marca": "Nutrado", "titulo": "Suplementação na rotina", "youtube": "6zc-LsDemq8" }
+        },
+        {
+          "titulo": "Receita proteica que os filhos aprovam",
+          "descricao": "Panqueca ou bolo com whey feito em casa, com os meninos provando. Mostra o produto além do shake e conversa com toda a família.",
+          "referencia": { "marca": "AllNutri", "titulo": "Lanche especial para os filhos", "youtube": "e0_ei6Qbof0" }
+        }
+      ]
+    }
+  ]
+}
