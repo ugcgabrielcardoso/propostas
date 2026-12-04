@@ -57,8 +57,8 @@ def pagina(m):
           <span class="num">0{i+1}</span>
           <h3>{e(d['titulo'])}</h3>
           <p>{e(d['descricao'])}</p>
-          <p class="ref">Parecido com este que já fiz:</p>
         </div>
+        <p class="ref">Parecido com este que já fiz:</p>
         {video_card(d['referencia'])}
       </article>''' for i, d in enumerate(m["ideias"]))
     msg = f"Oi Gabriel! Vi a proposta para a {m['marca']} e quero conversar."
@@ -101,19 +101,20 @@ def pagina(m):
   .btn-sec {{ display:inline-block; border:1.5px solid var(--ouro); color:var(--ouro); font-weight:700; padding:13px 22px; border-radius:999px; text-decoration:none; margin:6px 10px 6px 0; transition:background .2s,color .2s; }}
   .btn-sec:hover {{ background:var(--ouro); color:#111; }}
   /* ideias */
-  .ideias {{ display:grid; gap:28px; margin-top:36px; }}
-  .ideia {{ display:grid; grid-template-columns:1fr 260px; gap:32px; align-items:center; background:var(--carvao); border:1px solid var(--linha); border-radius:20px; padding:28px; }}
-  .num {{ font-family:var(--t); color:var(--ouro); font-size:1rem; }}
-  .ideia h3 {{ font-family:var(--t); font-size:1.45rem; margin:6px 0 10px; line-height:1.15; }}
-  .ideia p {{ color:#cfcfcf; }}
-  .ideia .ref {{ margin-top:16px; color:var(--ouro); font-weight:600; font-size:.88rem; }}
-  .video {{ width:100%; }}
+  .ideias {{ display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:36px; }}
+  .ideia {{ display:flex; flex-direction:column; background:var(--carvao); border:1px solid var(--linha); border-radius:20px; padding:24px 22px; }}
+  .num {{ font-family:var(--t); color:var(--ouro); font-size:.95rem; }}
+  .ideia h3 {{ font-family:var(--t); font-size:1.25rem; margin:4px 0 10px; line-height:1.15; }}
+  .ideia p {{ color:#cfcfcf; font-size:.93rem; line-height:1.55; }}
+  .ideia .ref {{ margin-top:auto; padding-top:18px; text-align:center; color:var(--ouro); font-weight:600; font-size:.82rem; }}
+  .ideia .video {{ padding-top:10px; }}
+  .video {{ width:100%; max-width:215px; margin-inline:auto; }}
   .play {{ position:relative; display:block; width:100%; aspect-ratio:9/16; border:0; border-radius:16px; overflow:hidden; cursor:pointer; background:#000; }}
   .play img {{ width:100%; height:100%; object-fit:cover; opacity:.92; transition:transform .4s, opacity .3s; }}
   .play:hover img {{ transform:scale(1.04); opacity:1; }}
-  .play-ico {{ position:absolute; inset:0; margin:auto; width:64px; height:64px; border-radius:50%; background:rgba(212,175,55,.95); color:#111; display:grid; place-items:center; font-size:1.4rem; padding-left:4px; }}
+  .play-ico {{ position:absolute; inset:0; margin:auto; width:56px; height:56px; border-radius:50%; background:rgba(212,175,55,.95); color:#111; display:grid; place-items:center; font-size:1.2rem; padding-left:4px; }}
   .video iframe {{ width:100%; aspect-ratio:9/16; border:0; border-radius:16px; display:block; background:#000; }}
-  .video figcaption {{ font-size:.82rem; color:var(--suave); margin-top:10px; }}
+  .video figcaption {{ font-size:.8rem; color:var(--suave); margin-top:10px; text-align:center; line-height:1.4; min-height:2.8em; }}
   .portfolio-cta {{ margin-top:40px; text-align:center; }}
   .portfolio-cta p {{ color:var(--suave); margin-bottom:12px; }}
   /* pacotes */
@@ -141,13 +142,32 @@ def pagina(m):
   footer h2 {{ margin-bottom:12px; }}
   footer .contatos {{ margin-top:22px; color:var(--suave); font-size:.92rem; }}
   .flutuante {{ position:fixed; right:18px; bottom:18px; z-index:9; box-shadow:0 10px 30px rgba(0,0,0,.5); }}
+  @media (max-width:980px) {{
+    .ideias {{ grid-template-columns:1fr; max-width:520px; margin-inline:auto; }}
+  }}
   @media (max-width:820px) {{
-    section {{ padding:56px 0; }}
-    .capa-grid {{ grid-template-columns:1fr; gap:28px; }}
-    .capa img {{ max-width:340px; aspect-ratio:1/1; }}
-    .ideia {{ grid-template-columns:1fr; padding:22px; }}
-    .ideia .video {{ max-width:300px; }}
+    section {{ padding:48px 0; }}
     .passos {{ grid-template-columns:1fr 1fr; }}
+    /* capa inteira na primeira dobra */
+    .capa {{ padding:22px 0 30px; }}
+    .capa-grid {{ grid-template-columns:1fr; gap:0; }}
+    .capa-grid > img {{ order:-1; width:118px; height:118px; aspect-ratio:auto; border-radius:50%; border:3px solid var(--ouro); object-position:50% 15%; margin-bottom:16px; }}
+    h1 {{ font-size:2rem; }}
+    .capa .rotulo {{ margin-bottom:8px; }}
+    .capa p.lead {{ font-size:.95rem; line-height:1.5; margin:12px 0 18px; }}
+    .btn {{ padding:13px 22px; font-size:.95rem; }}
+    .numeros {{ gap:10px; flex-wrap:nowrap; margin-top:20px; }}
+    .numeros > div {{ flex:1; }}
+    .numeros strong {{ font-size:1.35rem; }}
+    .numeros span {{ font-size:.7rem; line-height:1.3; display:block; margin-top:4px; }}
+    /* ideia + video na mesma dobra */
+    .ideias {{ gap:18px; }}
+    .ideia {{ padding:20px 18px; }}
+    .ideia h3 {{ font-size:1.15rem; }}
+    .ideia p {{ font-size:.88rem; }}
+    .ideia .ref {{ padding-top:12px; }}
+    .video {{ max-width:min(205px, 30vh); }}
+    .flutuante {{ padding:11px 18px; right:12px; bottom:12px; }}
   }}
 </style>
 </head>
