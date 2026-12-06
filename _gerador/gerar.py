@@ -297,7 +297,7 @@ def pagina(m):
   <div class="wrap">
     <p class="rotulo">Pacotes e valores</p>
     <h2>Escolha o formato que <em>cabe no plano</em> de vocês</h2>
-    <p class="intro">Todos os vídeos já incluem roteiro aprovado antes da gravação, legendas e <strong>6 meses de direito de uso em anúncios</strong>.</p>
+    <p class="intro">Todos os vídeos já incluem roteiro aprovado antes da gravação, legendas, <strong>até 2 rodadas de ajuste</strong> e <strong>6 meses de direito de uso em anúncios</strong>.</p>
     <div class="pacotes">{pacotes(m['tabela'])}</div>
     <p class="validade">Valores válidos até {e(m['validade'])}</p>
   </div>
@@ -311,7 +311,7 @@ def pagina(m):
       <div class="passo"><h4>Briefing</h4><p>Vocês contam o objetivo e o produto foco.</p></div>
       <div class="passo"><h4>Roteiro</h4><p>{'Mandamos' if nos else 'Mando'} o roteiro e só {'gravamos' if nos else 'gravo'} depois do OK de vocês.</p></div>
       <div class="passo"><h4>Gravação</h4><p>Produto em uso de verdade, no {'nosso' if nos else 'meu'} dia a dia.</p></div>
-      <div class="passo"><h4>Entrega</h4><p>Vídeos prontos para postar e rodar em anúncio.</p></div>
+      <div class="passo"><h4>Entrega</h4><p>Vídeos prontos para postar e rodar em anúncio, com até 2 rodadas de ajuste.</p></div>
     </div>
     <p class="marcas"><strong style="color:var(--texto)">Marcas que já confiaram no {'nosso' if nos else 'meu'} trabalho:</strong> {marcas_lista}</p>
   </div>
