@@ -378,6 +378,77 @@
       ],
       "logo": "https://www.gsuplementos.com.br/_nuxt/img/logo.b3d268e.svg",
       "cor_marca": "#009EDF"
+    },
+    {
+      "slug": "vankoff",
+      "marca": "Vankoff",
+      "para_quem": "gabriel",
+      "tabela": "gabriel",
+      "validade": "14/12/2026",
+      "titulo": "Vankoff do box <em>até a ceia</em>",
+      "abertura": "Sou o Gabriel, pai de gêmeos, faço CrossFit, corro e nado aqui no litoral de SP. Passo o dia indo do treino pro trabalho e pra praia com os meninos, e é exatamente esse caminho que quero mostrar com as peças da Vankoff.",
+      "o_que_vi": "O “escolha bem as suas dificuldades” e a pegada sport chic: peça que vai do treino pro dia a dia sem trocar de roupa. É bem assim que eu vivo, e é isso que vende em anúncio.",
+      "cor_marca": "#ffffff",
+      "escopo_intro": "Respondendo o que vocês perguntaram no direct. O pagamento é só em dinheiro: as peças vêm para a gravação.",
+      "escopo": [
+        {
+          "pergunta": "1 vídeo UGC de até 30s",
+          "resposta": "R$ 250",
+          "detalhe": "Roteiro aprovado antes de gravar e até 2 rodadas de ajuste."
+        },
+        {
+          "pergunta": "O mesmo vídeo com 3 ganchos diferentes",
+          "resposta": "R$ 300",
+          "detalhe": "R$ 250 do vídeo + R$ 50 por mais 2 ganchos, para testar qual abertura performa melhor."
+        },
+        {
+          "pergunta": "Uso em anúncio pago no Meta (90 dias)",
+          "resposta": "Já incluso",
+          "detalhe": "Sem custo à parte."
+        },
+        {
+          "pergunta": "Prazo de entrega",
+          "resposta": "Até 5 dias úteis",
+          "detalhe": "Contando a partir do recebimento das peças."
+        },
+        {
+          "pergunta": "Pagamento",
+          "resposta": "Até 48h após a entrega aprovada",
+          "detalhe": "Vocês enviam as peças que vão aparecer no vídeo; o pagamento não é feito em peças."
+        }
+      ],
+      "ideias": [
+        {
+          "titulo": "Do box até a ceia com a mesma peça",
+          "descricao": "Treino às 6h, levo os meninos, trabalho e chego na ceia de Natal sem trocar de roupa. Gancho: “escolhi bem a minha dificuldade: dois filhos e um WOD por dia”.",
+          "referencia": {
+            "marca": "ALLBRVE",
+            "titulo": "Roupa de treino que funciona",
+            "youtube": "K5PJ2k66Vew",
+            "creator": "gabriel"
+          }
+        },
+        {
+          "titulo": "Presente de Natal pro pai que não para",
+          "descricao": "Minha esposa me dá a Vankoff de presente e eu estreio no treino do dia seguinte. Formato de presente + teste real, ótimo para a reta final de compras de Natal.",
+          "referencia": {
+            "marca": "Pacer",
+            "titulo": "Look completo para correr",
+            "youtube": "F2XzYBlR3no",
+            "creator": "gabriel"
+          }
+        },
+        {
+          "titulo": "Teste no WOD pesado",
+          "descricao": "Burpee, corrida e calor do litoral: mostro como a peça fica depois do treino. Gravo 3 aberturas diferentes do mesmo vídeo para vocês testarem no anúncio.",
+          "referencia": {
+            "marca": "Pacer",
+            "titulo": "Roupa de corrida",
+            "youtube": "Rpkn9cRZt-U",
+            "creator": "gabriel"
+          }
+        }
+      ]
     }
   ],
   "whatsapp": {

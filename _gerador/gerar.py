@@ -130,6 +130,19 @@ def pagina(m):
     </div>
   </div>
 </section>'''
+    escopo = ""
+    if m.get("escopo"):
+        linhas = "".join(f'<div class="esc-item"><span>{e(x["pergunta"])}</span><strong>{e(x["resposta"])}</strong>'
+                         + (f'<small>{e(x["detalhe"])}</small>' if x.get("detalhe") else "") + '</div>' for x in m["escopo"])
+        escopo = f'''
+<section id="escopo">
+  <div class="wrap">
+    <p class="rotulo">O que vocês pediram</p>
+    <h2>O orçamento que vocês pediram, <em>direto ao ponto</em></h2>
+    <p class="intro">{e(m.get("escopo_intro", "Respondendo o que vocês perguntaram no direct."))}</p>
+    <div class="escopo">{linhas}</div>
+  </div>
+</section>'''
     if T["escuro"]:
         em_css = f"em {{ font-style:normal; color:{T['destaque']}; }}"
     else:
@@ -207,6 +220,11 @@ def pagina(m):
   .video figcaption {{ font-size:.8rem; color:var(--suave); margin-top:10px; text-align:center; line-height:1.4; min-height:2.8em; }}
   .portfolio-cta {{ margin-top:40px; text-align:center; }}
   .portfolio-cta p {{ color:var(--suave); margin-bottom:12px; }}
+  .escopo {{ display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:16px; margin-top:32px; }}
+  .esc-item {{ background:var(--card); border:1px solid var(--linha); border-left:4px solid var(--acento); border-radius:16px; padding:20px 22px; display:flex; flex-direction:column; gap:6px; }}
+  .esc-item span {{ color:var(--suave); font-size:.88rem; font-weight:600; }}
+  .esc-item strong {{ font-family:var(--t); font-size:1.45rem; font-weight:900; line-height:1.15; }}
+  .esc-item small {{ color:var(--suave); font-size:.85rem; line-height:1.45; }}
   .pacotes {{ display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:18px; margin-top:36px; align-items:stretch; }}
   .pacote {{ position:relative; background:var(--card); border:1px solid var(--linha); border-radius:20px; padding:28px 24px; }}
   .pacote.rec {{ border:2px solid var(--acento); }}
@@ -293,9 +311,10 @@ def pagina(m):
   </div>
 </section>
 
+{escopo}
 <section id="pacotes">
   <div class="wrap">
-    <p class="rotulo">Pacotes e valores</p>
+    <p class="rotulo">{'Para testar mais criativos' if m.get('escopo') else 'Pacotes e valores'}</p>
     <h2>Escolha o formato que <em>cabe no plano</em> de vocês</h2>
     <p class="intro">Todos os vídeos já incluem roteiro aprovado antes da gravação, legendas, <strong>até 2 rodadas de ajuste</strong> e <strong>6 meses de direito de uso em anúncios</strong>.</p>
     <div class="pacotes">{pacotes(m['tabela'])}</div>
