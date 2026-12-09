@@ -1,573 +1,618 @@
 {
-  "creators": {
-    "gabriel": {
-      "nome": "Gabriel",
-      "portfolio": "https://ugcgabrielcardoso.github.io/Portfolio/"
-    },
-    "stephany": {
-      "nome": "Stephany",
-      "portfolio": "https://ugcstesantos.github.io/"
-    }
+ "creators": {
+  "gabriel": {
+   "nome": "Gabriel",
+   "portfolio": "https://ugcgabrielcardoso.github.io/Portfolio/"
   },
-  "precos": {
-    "gabriel": [
-      {
-        "nome": "Avulso",
-        "preco": "R$ 250",
-        "argumento": "2 criativos para testar",
-        "itens": [
-          "1 vídeo UGC",
-          "1 gancho extra (outra abertura)",
-          "6 meses de uso em anúncios"
-        ]
-      },
-      {
-        "nome": "Teste",
-        "preco": "R$ 750",
-        "argumento": "9 criativos · R$ 83 por criativo",
-        "itens": [
-          "3 vídeos UGC",
-          "2 ganchos extras por vídeo",
-          "6 meses de uso em anúncios"
-        ]
-      },
-      {
-        "nome": "Escala",
-        "preco": "R$ 1.250",
-        "recomendado": true,
-        "argumento": "15 criativos e 9 meses de anúncio",
-        "itens": [
-          "5 vídeos UGC",
-          "2 ganchos extras por vídeo",
-          "Versões com e sem legenda",
-          "9 meses de uso em anúncios (+3 de bônus)"
-        ]
-      },
-      {
-        "nome": "Mensal",
-        "preco": "R$ 1.000",
-        "sufixo": "/mês",
-        "argumento": "Criativo novo todo mês",
-        "itens": [
-          "4 vídeos por mês, por 3 meses",
-          "Ideias novas a cada mês",
-          "Prioridade na entrega",
-          "6 meses de uso em anúncios"
-        ]
-      }
-    ],
-    "dupla": [
-      {
-        "nome": "Dupla 1",
-        "preco": "R$ 700",
-        "argumento": "Duas visões do mesmo produto",
-        "itens": [
-          "1 vídeo do Gabriel",
-          "1 vídeo da Stephany",
-          "6 meses de uso em anúncios"
-        ]
-      },
-      {
-        "nome": "Dupla 2",
-        "preco": "R$ 1.350",
-        "recomendado": true,
-        "argumento": "4 vídeos, público masculino e feminino",
-        "itens": [
-          "2 vídeos do Gabriel",
-          "2 vídeos da Stephany",
-          "6 meses de uso em anúncios"
-        ]
-      },
-      {
-        "nome": "Dupla 3",
-        "preco": "R$ 1.950",
-        "argumento": "7 vídeos com o bônus",
-        "itens": [
-          "3 vídeos do Gabriel",
-          "3 vídeos da Stephany",
-          "1 vídeo do casal de bônus",
-          "6 meses de uso em anúncios"
-        ]
-      }
-    ],
-    "stephany": [
-      {
-        "nome": "1 vídeo",
-        "preco": "R$ 450",
-        "itens": [
-          "1 vídeo UGC",
-          "6 meses de uso em anúncios"
-        ]
-      },
-      {
-        "nome": "2 vídeos",
-        "preco": "R$ 850",
-        "recomendado": true,
-        "itens": [
-          "2 vídeos UGC",
-          "6 meses de uso em anúncios"
-        ]
-      },
-      {
-        "nome": "3 vídeos",
-        "preco": "R$ 1.200",
-        "itens": [
-          "3 vídeos UGC",
-          "6 meses de uso em anúncios"
-        ]
-      }
-    ]
-  },
-  "marcas": [
-    {
-      "slug": "insider",
-      "marca": "Insider",
-      "para_quem": "gabriel",
-      "tabela": "gabriel",
-      "validade": "11/12/2026",
-      "titulo": "Insider na rotina de quem <em>não para</em>",
-      "abertura": "Sou o Gabriel, pai de gêmeos, faço CrossFit, corro e nado. Minha rotina é o teste perfeito para roupa que precisa aguentar o dia inteiro, e é isso que quero mostrar nos vídeos da Insider.",
-      "ideias": [
-        {
-          "titulo": "Do treino ao trabalho com a mesma camiseta",
-          "descricao": "Começo no box às 6h, levo os meninos na escola e vou trabalhar sem trocar de roupa. O vídeo mostra a peça passando pelo dia todo, com o gancho: “quanto tempo uma camiseta aguenta a rotina de um pai de gêmeos?”.",
-          "referencia": {
-            "marca": "Minimal Club",
-            "titulo": "Parei de comprar camiseta barata",
-            "youtube": "iLZZp6H5Q8w",
-            "creator": "gabriel"
-          }
-        },
-        {
-          "titulo": "Teste real no CrossFit",
-          "descricao": "Treino pesado com a peça Insider e comparação honesta: como ela fica depois do WOD. Formato de prova, que funciona muito bem em anúncio para quem treina.",
-          "referencia": {
-            "marca": "Pacer",
-            "titulo": "Look completo para correr",
-            "youtube": "F2XzYBlR3no",
-            "creator": "gabriel"
-          }
-        },
-        {
-          "titulo": "A cueca que não sobe na corrida",
-          "descricao": "Corrida na praia, natação e dia a dia. Vídeo direto ao ponto sobre conforto, com uma abertura que pega quem já passou pelo problema.",
-          "referencia": {
-            "marca": "Kevland",
-            "titulo": "Cueca para treino",
-            "youtube": "xBr6V0CjE-Q",
-            "creator": "gabriel"
-          }
-        }
-      ],
-      "logo": "logo.svg",
-      "cor_marca": "#ffffff",
-      "contato_nome": "Rafael"
-    },
-    {
-      "slug": "soldiers",
-      "marca": "Soldiers Nutrition",
-      "para_quem": "gabriel",
-      "tabela": "gabriel",
-      "validade": "11/12/2026",
-      "titulo": "Soldiers na rotina de um <em>pai atleta</em>",
-      "abertura": "Sou o Gabriel, pai de gêmeos, faço CrossFit, corro e cozinho tudo em casa. Suplemento faz parte da minha rotina de verdade, e é desse jeito que quero mostrar a Soldiers.",
-      "ideias": [
-        {
-          "titulo": "Pré-treino antes do WOD das 6h",
-          "descricao": "Acordo cedo, preparo o pré-treino e vou para o box. O vídeo mostra o antes e o depois do treino, com gancho para quem treina cedo e precisa render.",
-          "referencia": {
-            "marca": "Confit Suplementos",
-            "titulo": "Pré-treino para os dias pesados",
-            "youtube": "1e2y9DR7YrY",
-            "creator": "gabriel"
-          }
-        },
-        {
-          "titulo": "Minha suplementação em 30 segundos",
-          "descricao": "O que eu tomo e quando, de forma rápida e prática. Formato que segura a atenção e apresenta mais de um produto da linha.",
-          "referencia": {
-            "marca": "Nutrado",
-            "titulo": "Suplementação na rotina",
-            "youtube": "6zc-LsDemq8",
-            "creator": "gabriel"
-          }
-        },
-        {
-          "titulo": "Receita proteica que os filhos aprovam",
-          "descricao": "Panqueca ou bolo com whey feito em casa, com os meninos provando. Mostra o produto além do shake e conversa com toda a família.",
-          "referencia": {
-            "marca": "AllNutri",
-            "titulo": "Lanche especial para os filhos",
-            "youtube": "e0_ei6Qbof0",
-            "creator": "gabriel"
-          }
-        }
-      ],
-      "logo": "https://soldiersnutrition.com.br/cdn/shop/files/Layer_1-2.png?width=400",
-      "cor_marca": "#00A650"
-    },
-    {
-      "slug": "vitafor",
-      "marca": "Vitafor",
-      "para_quem": "gabriel",
-      "tabela": "gabriel",
-      "validade": "14/12/2026",
-      "titulo": "Vitafor na preparação de um <em>pai atleta</em>",
-      "abertura": "Sou o Gabriel, pai de gêmeos, faço CrossFit, nado e corro no litoral de SP. Treino de verdade, com rotina de pai, e é assim que quero mostrar a Vitafor: no box, no longão e na cozinha de casa.",
-      "ideias": [
-        {
-          "titulo": "Minha meta de Ano Novo: a primeira prova",
-          "descricao": "Série curta mostrando a preparação para uma prova em janeiro: treino cedo, hidratação e recuperação com Vitafor. Gancho para quem colocou uma prova como meta do ano.",
-          "referencia": {
-            "marca": "Pacer",
-            "titulo": "Look completo para correr",
-            "youtube": "F2XzYBlR3no",
-            "creator": "gabriel"
-          }
-        },
-        {
-          "titulo": "Do box ao longão em 30 segundos",
-          "descricao": "O que eu tomo antes do WOD e depois do longão, de forma rápida e prática. Formato que segura a atenção e apresenta mais de um produto da linha.",
-          "referencia": {
-            "marca": "Confit Suplementos",
-            "titulo": "Suplementos para cada objetivo",
-            "youtube": "BVP84G2giDo",
-            "creator": "gabriel"
-          }
-        },
-        {
-          "titulo": "Whey na cozinha com os gêmeos",
-          "descricao": "Receita proteica feita em casa com os meninos ajudando e provando. Mostra a Vitafor além do shake e conversa com toda a família.",
-          "referencia": {
-            "marca": "AllNutri",
-            "titulo": "Lanche especial para os filhos",
-            "youtube": "e0_ei6Qbof0",
-            "creator": "gabriel"
-          }
-        }
-      ],
-      "logo": "logo.svg",
-      "logo_original": true,
-      "cor_marca": "#AD2624"
-    },
-    {
-      "slug": "probiotica",
-      "marca": "Probiótica",
-      "para_quem": "dupla",
-      "tabela": "dupla",
-      "validade": "14/12/2026",
-      "titulo": "Probiótica no treino de um <em>casal que não para</em>",
-      "abertura": "Somos o Gabriel e a Stephany, casal de criadores UGC do litoral de SP e pais de gêmeos. Treinamos CrossFit juntos, e o Gabriel ainda nada e corre. Com a gente, a Probiótica fala com o público masculino e o feminino no mesmo pacote.",
-      "ideias": [
-        {
-          "titulo": "Endurance no mar do litoral",
-          "descricao": "Natação em águas abertas e corrida na praia com a linha Endurance. Mostra hidratação e energia no calor de verdade, com gancho para quem tem meta de prova em janeiro.",
-          "referencia": {
-            "marca": "Baduca Natação",
-            "titulo": "Aula de natação com professor",
-            "youtube": "dGPypfjNCBM",
-            "creator": "gabriel"
-          }
-        },
-        {
-          "titulo": "Casal no WOD: pré e pós-treino",
-          "descricao": "Ele e ela no box, cada um mostrando o seu momento de suplementar. Dois pontos de vista no mesmo vídeo, que funciona para os dois públicos nos anúncios.",
-          "referencia": {
-            "marca": "Strongest Supplements",
-            "titulo": "Treino com energia compartilhada",
-            "youtube": "Ae_DrkoeIjg",
-            "creator": "stephany"
-          }
-        },
-        {
-          "titulo": "Whey Bar na bolsa da família",
-          "descricao": "O lanche que salva entre o box, a escola dos meninos e a praia. Vídeo leve, de dia a dia, mostrando a praticidade do produto.",
-          "referencia": {
-            "marca": "Nutrado",
-            "titulo": "Suplementação na rotina",
-            "youtube": "6zc-LsDemq8",
-            "creator": "gabriel"
-          }
-        }
-      ],
-      "logo": "https://cdn-retailhub.com/retail-hub/b8bdd38f-1152-4875-a9e9-83e01967c536.svg",
-      "cor_marca": "#0A1FE9"
-    },
-    {
-      "slug": "souly",
-      "marca": "Souly",
-      "para_quem": "dupla",
-      "tabela": "dupla",
-      "validade": "14/12/2026",
-      "titulo": "Souly na cozinha de uma <em>família que treina</em>",
-      "abertura": "Somos o Gabriel e a Stephany, casal de criadores UGC do litoral de SP e pais de gêmeos. Treinamos CrossFit juntos e cozinhamos tudo em casa, então superalimento entra fácil no nosso dia a dia.",
-      "ideias": [
-        {
-          "titulo": "Ceia de Natal mais leve com Souly",
-          "descricao": "Uma receita de Natal feita em casa com a canela do Ceilão e outros produtos da Souly, com os gêmeos ajudando. Conteúdo sazonal que vira anúncio na hora.",
-          "referencia": {
-            "marca": "Rasco",
-            "titulo": "Receita de frango",
-            "youtube": "XJ1BWWTj4yY",
-            "creator": "gabriel"
-          }
-        },
-        {
-          "titulo": "O shot da manhã antes do box",
-          "descricao": "Ela mostra o ritual da manhã com Souly antes do treino. Formato de rotina, curto e direto, que conversa com quem busca bem-estar.",
-          "referencia": {
-            "marca": "Akmos",
-            "titulo": "Cuidado que começa de dentro",
-            "youtube": "s43TG2DlkMk",
-            "creator": "stephany"
-          }
-        },
-        {
-          "titulo": "Lanche dos gêmeos com superalimento",
-          "descricao": "Ele prepara um lanche saudável para os meninos com Souly e eles aprovam (ou não!) na hora. Reação real de criança prende a atenção.",
-          "referencia": {
-            "marca": "AllNutri",
-            "titulo": "Lanche especial para os filhos",
-            "youtube": "e0_ei6Qbof0",
-            "creator": "gabriel"
-          }
-        }
-      ],
-      "logo": "https://acdn-us.mitiendanube.com/stores/003/284/631/themes/common/logo-666142165-1686147558-dfc356e5c359450cb6461087f12897891686147558-320-0.webp",
-      "cor_marca": "#7A9A1A"
-    },
-    {
-      "slug": "growth",
-      "marca": "Growth Supplements",
-      "para_quem": "dupla",
-      "tabela": "dupla",
-      "validade": "14/12/2026",
-      "titulo": "Growth na rotina de uma <em>família de atletas</em>",
-      "abertura": "Somos o Gabriel e a Stephany, casal de criadores UGC do litoral de SP e pais de gêmeos que treinam CrossFit. Treinamos juntos, e o Gabriel ainda nada e corre. Com a gente, a Growth chega no público masculino e no feminino ao mesmo tempo.",
-      "ideias": [
-        {
-          "titulo": "Kit Growth de presente de Natal",
-          "descricao": "Um troca com o outro um kit Growth de presente e já usa no treino do dia seguinte. Gancho de presente para quem treina, ideal para dezembro.",
-          "referencia": {
-            "marca": "MOVE",
-            "titulo": "Presente de Dia das Mães",
-            "youtube": "_lFoq8jQJjk",
-            "creator": "stephany"
-          }
-        },
-        {
-          "titulo": "Linha Endurance no longão do litoral",
-          "descricao": "Corrida longa no calor com a linha Endurance, mostrando energia e hidratação no treino de verdade. Conversa com quem tem prova como meta do ano novo.",
-          "referencia": {
-            "marca": "Pacer",
-            "titulo": "Look completo para correr",
-            "youtube": "F2XzYBlR3no",
-            "creator": "gabriel"
-          }
-        },
-        {
-          "titulo": "Pós-treino em família no box",
-          "descricao": "Os quatro no box: pai, mãe e os gêmeos. No fim, o lanche com barrinha Growth. Mostra que a marca é de todo mundo que treina, de qualquer idade.",
-          "referencia": {
-            "marca": "Cross Caraguá",
-            "titulo": "Dia de treino com os filhos",
-            "youtube": "J9BgrTvQS5s",
-            "creator": "gabriel"
-          }
-        }
-      ],
-      "logo": "https://www.gsuplementos.com.br/_nuxt/img/logo.b3d268e.svg",
-      "cor_marca": "#009EDF"
-    },
-    {
-      "slug": "vankoff",
-      "marca": "Vankoff",
-      "para_quem": "gabriel",
-      "tabela": "gabriel",
-      "validade": "14/12/2026",
-      "titulo": "Vankoff do box <em>até a ceia</em>",
-      "abertura": "Sou o Gabriel, pai de gêmeos, faço CrossFit, corro e nado aqui no litoral de SP. Passo o dia indo do treino pro trabalho e pra praia com os meninos, e é exatamente esse caminho que quero mostrar com as peças da Vankoff.",
-      "o_que_vi": "O “escolha bem as suas dificuldades” e a pegada sport chic: peça que vai do treino pro dia a dia sem trocar de roupa. É bem assim que eu vivo, e é isso que vende em anúncio.",
-      "cor_marca": "#ffffff",
-      "escopo_intro": "Respondendo o que vocês perguntaram no direct. O pagamento é só em dinheiro: as peças vêm para a gravação.",
-      "escopo": [
-        {
-          "pergunta": "1 vídeo UGC de até 30s",
-          "resposta": "R$ 250",
-          "detalhe": "Roteiro aprovado antes de gravar e até 2 rodadas de ajuste."
-        },
-        {
-          "pergunta": "O mesmo vídeo com 3 ganchos diferentes",
-          "resposta": "R$ 300",
-          "detalhe": "R$ 250 do vídeo + R$ 50 por mais 2 ganchos, para testar qual abertura performa melhor."
-        },
-        {
-          "pergunta": "Uso em anúncio pago no Meta (90 dias)",
-          "resposta": "Já incluso",
-          "detalhe": "Sem custo à parte."
-        },
-        {
-          "pergunta": "Prazo de entrega",
-          "resposta": "Até 5 dias úteis",
-          "detalhe": "Contando a partir do recebimento das peças."
-        },
-        {
-          "pergunta": "Pagamento",
-          "resposta": "Até 48h após a entrega aprovada",
-          "detalhe": "Vocês enviam as peças que vão aparecer no vídeo; o pagamento não é feito em peças."
-        }
-      ],
-      "ideias": [
-        {
-          "titulo": "Do box até a ceia com a mesma peça",
-          "descricao": "Treino às 6h, levo os meninos, trabalho e chego na ceia de Natal sem trocar de roupa. Gancho: “escolhi bem a minha dificuldade: dois filhos e um WOD por dia”.",
-          "referencia": {
-            "marca": "ALLBRVE",
-            "titulo": "Roupa de treino que funciona",
-            "youtube": "K5PJ2k66Vew",
-            "creator": "gabriel"
-          }
-        },
-        {
-          "titulo": "Presente de Natal pro pai que não para",
-          "descricao": "Minha esposa me dá a Vankoff de presente e eu estreio no treino do dia seguinte. Formato de presente + teste real, ótimo para a reta final de compras de Natal.",
-          "referencia": {
-            "marca": "Pacer",
-            "titulo": "Look completo para correr",
-            "youtube": "F2XzYBlR3no",
-            "creator": "gabriel"
-          }
-        },
-        {
-          "titulo": "Teste no WOD pesado",
-          "descricao": "Burpee, corrida e calor do litoral: mostro como a peça fica depois do treino. Gravo 3 aberturas diferentes do mesmo vídeo para vocês testarem no anúncio.",
-          "referencia": {
-            "marca": "Minimal Club",
-            "titulo": "Parei de comprar camiseta barata",
-            "youtube": "iLZZp6H5Q8w",
-            "creator": "gabriel"
-          }
-        }
-      ]
-    }
-  ],
-  "whatsapp": {
-    "numero": "5511976311538",
-    "exibir": "WhatsApp (11) 97631-1538",
-    "email": "ugcgabrielcardoso@gmail.com"
-  },
-  "por_tema": {
-    "gabriel": {
-      "nome": "Gabriel Cardoso",
-      "creators": [
-        "gabriel"
-      ],
-      "og_foto": "foto-capa.jpg",
-      "numeros": [
-        {
-          "valor": "+200",
-          "rotulo": "conteúdos entregues"
-        },
-        {
-          "valor": "+50",
-          "rotulo": "marcas atendidas"
-        },
-        {
-          "valor": "244 mil",
-          "rotulo": "views no melhor reels"
-        }
-      ],
-      "marcas": [
-        "Perplexity",
-        "Banco Inter",
-        "OLX",
-        "Webmotors",
-        "Brinox",
-        "Rasco",
-        "Minimal Club",
-        "Pacer",
-        "Kevland",
-        "Confit",
-        "Nutrado",
-        "Rap10",
-        "Shell Box",
-        "Coza"
-      ]
-    },
-    "stephany": {
-      "nome": "Stephany Santos",
-      "creators": [
-        "stephany"
-      ],
-      "og_foto": "steph-capa.jpg",
-      "numeros": [
-        {
-          "valor": "+100",
-          "rotulo": "vídeos entregues"
-        },
-        {
-          "valor": "+90",
-          "rotulo": "marcas atendidas"
-        },
-        {
-          "valor": "1,6 mi",
-          "rotulo": "views no maior vídeo"
-        }
-      ],
-      "marcas": [
-        "Pink Perfect",
-        "L'Oréal Paris",
-        "Under Armour",
-        "Dove",
-        "Sallve",
-        "Magalu",
-        "Eudora",
-        "ALLBRVE",
-        "TNC",
-        "Kaisan",
-        "Dermage",
-        "Lojão do Brás",
-        "Toda Up",
-        "Akmos"
-      ]
-    },
-    "dupla": {
-      "nome": "Gabriel & Stephany",
-      "creators": [
-        "gabriel",
-        "stephany"
-      ],
-      "og_foto": "foto-capa.jpg",
-      "numeros": [
-        {
-          "valor": "+300",
-          "rotulo": "conteúdos entregues"
-        },
-        {
-          "valor": "2",
-          "rotulo": "creators, 1 família que treina"
-        },
-        {
-          "valor": "1,6 mi",
-          "rotulo": "views no maior vídeo"
-        }
-      ],
-      "marcas": [
-        "Perplexity",
-        "L'Oréal Paris",
-        "Under Armour",
-        "Banco Inter",
-        "Dove",
-        "Magalu",
-        "OLX",
-        "Brinox",
-        "Rasco",
-        "Sallve",
-        "ALLBRVE",
-        "Confit",
-        "Pink Perfect",
-        "Minimal Club"
-      ]
-    }
+  "stephany": {
+   "nome": "Stephany",
+   "portfolio": "https://ugcstesantos.github.io/"
   }
+ },
+ "precos": {
+  "gabriel": [
+   {
+    "nome": "Avulso",
+    "preco": "R$ 250",
+    "argumento": "2 criativos para testar",
+    "itens": [
+     "1 vídeo UGC",
+     "1 gancho extra (outra abertura)",
+     "6 meses de uso em anúncios"
+    ]
+   },
+   {
+    "nome": "Teste",
+    "preco": "R$ 750",
+    "argumento": "9 criativos · R$ 83 por criativo",
+    "itens": [
+     "3 vídeos UGC",
+     "2 ganchos extras por vídeo",
+     "6 meses de uso em anúncios"
+    ]
+   },
+   {
+    "nome": "Escala",
+    "preco": "R$ 1.250",
+    "recomendado": true,
+    "argumento": "15 criativos e 9 meses de anúncio",
+    "itens": [
+     "5 vídeos UGC",
+     "2 ganchos extras por vídeo",
+     "Versões com e sem legenda",
+     "9 meses de uso em anúncios (+3 de bônus)"
+    ]
+   },
+   {
+    "nome": "Mensal",
+    "preco": "R$ 1.000",
+    "sufixo": "/mês",
+    "argumento": "Criativo novo todo mês",
+    "itens": [
+     "4 vídeos por mês, por 3 meses",
+     "Ideias novas a cada mês",
+     "Prioridade na entrega",
+     "6 meses de uso em anúncios"
+    ]
+   }
+  ],
+  "dupla": [
+   {
+    "nome": "Dupla 1",
+    "preco": "R$ 700",
+    "argumento": "Duas visões do mesmo produto",
+    "itens": [
+     "1 vídeo do Gabriel",
+     "1 vídeo da Stephany",
+     "6 meses de uso em anúncios"
+    ]
+   },
+   {
+    "nome": "Dupla 2",
+    "preco": "R$ 1.350",
+    "recomendado": true,
+    "argumento": "4 vídeos, público masculino e feminino",
+    "itens": [
+     "2 vídeos do Gabriel",
+     "2 vídeos da Stephany",
+     "6 meses de uso em anúncios"
+    ]
+   },
+   {
+    "nome": "Dupla 3",
+    "preco": "R$ 1.950",
+    "argumento": "7 vídeos com o bônus",
+    "itens": [
+     "3 vídeos do Gabriel",
+     "3 vídeos da Stephany",
+     "1 vídeo do casal de bônus",
+     "6 meses de uso em anúncios"
+    ]
+   }
+  ],
+  "stephany": [
+   {
+    "nome": "1 vídeo",
+    "preco": "R$ 450",
+    "itens": [
+     "1 vídeo UGC",
+     "6 meses de uso em anúncios"
+    ]
+   },
+   {
+    "nome": "2 vídeos",
+    "preco": "R$ 850",
+    "recomendado": true,
+    "itens": [
+     "2 vídeos UGC",
+     "6 meses de uso em anúncios"
+    ]
+   },
+   {
+    "nome": "3 vídeos",
+    "preco": "R$ 1.200",
+    "itens": [
+     "3 vídeos UGC",
+     "6 meses de uso em anúncios"
+    ]
+   }
+  ]
+ },
+ "marcas": [
+  {
+   "slug": "insider",
+   "marca": "Insider",
+   "para_quem": "gabriel",
+   "tabela": "gabriel",
+   "validade": "11/12/2026",
+   "titulo": "Insider na rotina de quem <em>não para</em>",
+   "abertura": "Sou o Gabriel, pai de gêmeos, faço CrossFit, corro e nado. Minha rotina é o teste perfeito para roupa que precisa aguentar o dia inteiro, e é isso que quero mostrar nos vídeos da Insider.",
+   "ideias": [
+    {
+     "titulo": "Do treino ao trabalho com a mesma camiseta",
+     "descricao": "Começo no box às 6h, levo os meninos na escola e vou trabalhar sem trocar de roupa. O vídeo mostra a peça passando pelo dia todo, com o gancho: “quanto tempo uma camiseta aguenta a rotina de um pai de gêmeos?”.",
+     "referencia": {
+      "marca": "Minimal Club",
+      "titulo": "Parei de comprar camiseta barata",
+      "youtube": "iLZZp6H5Q8w",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "Teste real no CrossFit",
+     "descricao": "Treino pesado com a peça Insider e comparação honesta: como ela fica depois do WOD. Formato de prova, que funciona muito bem em anúncio para quem treina.",
+     "referencia": {
+      "marca": "Pacer",
+      "titulo": "Look completo para correr",
+      "youtube": "F2XzYBlR3no",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "A cueca que não sobe na corrida",
+     "descricao": "Corrida na praia, natação e dia a dia. Vídeo direto ao ponto sobre conforto, com uma abertura que pega quem já passou pelo problema.",
+     "referencia": {
+      "marca": "Kevland",
+      "titulo": "Cueca para treino",
+      "youtube": "xBr6V0CjE-Q",
+      "creator": "gabriel"
+     }
+    }
+   ],
+   "logo": "logo.svg",
+   "cor_marca": "#ffffff",
+   "contato_nome": "Rafael"
+  },
+  {
+   "slug": "soldiers",
+   "marca": "Soldiers Nutrition",
+   "para_quem": "gabriel",
+   "tabela": "gabriel",
+   "validade": "11/12/2026",
+   "titulo": "Soldiers na rotina de um <em>pai atleta</em>",
+   "abertura": "Sou o Gabriel, pai de gêmeos, faço CrossFit, corro e cozinho tudo em casa. Suplemento faz parte da minha rotina de verdade, e é desse jeito que quero mostrar a Soldiers.",
+   "ideias": [
+    {
+     "titulo": "Pré-treino antes do WOD das 6h",
+     "descricao": "Acordo cedo, preparo o pré-treino e vou para o box. O vídeo mostra o antes e o depois do treino, com gancho para quem treina cedo e precisa render.",
+     "referencia": {
+      "marca": "Confit Suplementos",
+      "titulo": "Pré-treino para os dias pesados",
+      "youtube": "1e2y9DR7YrY",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "Minha suplementação em 30 segundos",
+     "descricao": "O que eu tomo e quando, de forma rápida e prática. Formato que segura a atenção e apresenta mais de um produto da linha.",
+     "referencia": {
+      "marca": "Nutrado",
+      "titulo": "Suplementação na rotina",
+      "youtube": "6zc-LsDemq8",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "Receita proteica que os filhos aprovam",
+     "descricao": "Panqueca ou bolo com whey feito em casa, com os meninos provando. Mostra o produto além do shake e conversa com toda a família.",
+     "referencia": {
+      "marca": "AllNutri",
+      "titulo": "Lanche especial para os filhos",
+      "youtube": "e0_ei6Qbof0",
+      "creator": "gabriel"
+     }
+    }
+   ],
+   "logo": "https://soldiersnutrition.com.br/cdn/shop/files/Layer_1-2.png?width=400",
+   "cor_marca": "#00A650"
+  },
+  {
+   "slug": "vitafor",
+   "marca": "Vitafor",
+   "para_quem": "gabriel",
+   "tabela": "gabriel",
+   "validade": "14/12/2026",
+   "titulo": "Vitafor na preparação de um <em>pai atleta</em>",
+   "abertura": "Sou o Gabriel, pai de gêmeos, faço CrossFit, nado e corro no litoral de SP. Treino de verdade, com rotina de pai, e é assim que quero mostrar a Vitafor: no box, no longão e na cozinha de casa.",
+   "ideias": [
+    {
+     "titulo": "Minha meta de Ano Novo: a primeira prova",
+     "descricao": "Série curta mostrando a preparação para uma prova em janeiro: treino cedo, hidratação e recuperação com Vitafor. Gancho para quem colocou uma prova como meta do ano.",
+     "referencia": {
+      "marca": "Pacer",
+      "titulo": "Look completo para correr",
+      "youtube": "F2XzYBlR3no",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "Do box ao longão em 30 segundos",
+     "descricao": "O que eu tomo antes do WOD e depois do longão, de forma rápida e prática. Formato que segura a atenção e apresenta mais de um produto da linha.",
+     "referencia": {
+      "marca": "Confit Suplementos",
+      "titulo": "Suplementos para cada objetivo",
+      "youtube": "BVP84G2giDo",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "Whey na cozinha com os gêmeos",
+     "descricao": "Receita proteica feita em casa com os meninos ajudando e provando. Mostra a Vitafor além do shake e conversa com toda a família.",
+     "referencia": {
+      "marca": "AllNutri",
+      "titulo": "Lanche especial para os filhos",
+      "youtube": "e0_ei6Qbof0",
+      "creator": "gabriel"
+     }
+    }
+   ],
+   "logo": "logo.svg",
+   "logo_original": true,
+   "cor_marca": "#AD2624"
+  },
+  {
+   "slug": "probiotica",
+   "marca": "Probiótica",
+   "para_quem": "dupla",
+   "tabela": "dupla",
+   "validade": "14/12/2026",
+   "titulo": "Probiótica no treino de um <em>casal que não para</em>",
+   "abertura": "Somos o Gabriel e a Stephany, casal de criadores UGC do litoral de SP e pais de gêmeos. Treinamos CrossFit juntos, e o Gabriel ainda nada e corre. Com a gente, a Probiótica fala com o público masculino e o feminino no mesmo pacote.",
+   "ideias": [
+    {
+     "titulo": "Endurance no mar do litoral",
+     "descricao": "Natação em águas abertas e corrida na praia com a linha Endurance. Mostra hidratação e energia no calor de verdade, com gancho para quem tem meta de prova em janeiro.",
+     "referencia": {
+      "marca": "Baduca Natação",
+      "titulo": "Aula de natação com professor",
+      "youtube": "dGPypfjNCBM",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "Casal no WOD: pré e pós-treino",
+     "descricao": "Ele e ela no box, cada um mostrando o seu momento de suplementar. Dois pontos de vista no mesmo vídeo, que funciona para os dois públicos nos anúncios.",
+     "referencia": {
+      "marca": "Strongest Supplements",
+      "titulo": "Treino com energia compartilhada",
+      "youtube": "Ae_DrkoeIjg",
+      "creator": "stephany"
+     }
+    },
+    {
+     "titulo": "Whey Bar na bolsa da família",
+     "descricao": "O lanche que salva entre o box, a escola dos meninos e a praia. Vídeo leve, de dia a dia, mostrando a praticidade do produto.",
+     "referencia": {
+      "marca": "Nutrado",
+      "titulo": "Suplementação na rotina",
+      "youtube": "6zc-LsDemq8",
+      "creator": "gabriel"
+     }
+    }
+   ],
+   "logo": "https://cdn-retailhub.com/retail-hub/b8bdd38f-1152-4875-a9e9-83e01967c536.svg",
+   "cor_marca": "#0A1FE9"
+  },
+  {
+   "slug": "souly",
+   "marca": "Souly",
+   "para_quem": "dupla",
+   "tabela": "dupla",
+   "validade": "14/12/2026",
+   "titulo": "Souly na cozinha de uma <em>família que treina</em>",
+   "abertura": "Somos o Gabriel e a Stephany, casal de criadores UGC do litoral de SP e pais de gêmeos. Treinamos CrossFit juntos e cozinhamos tudo em casa, então superalimento entra fácil no nosso dia a dia.",
+   "ideias": [
+    {
+     "titulo": "Ceia de Natal mais leve com Souly",
+     "descricao": "Uma receita de Natal feita em casa com a canela do Ceilão e outros produtos da Souly, com os gêmeos ajudando. Conteúdo sazonal que vira anúncio na hora.",
+     "referencia": {
+      "marca": "Rasco",
+      "titulo": "Receita de frango",
+      "youtube": "XJ1BWWTj4yY",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "O shot da manhã antes do box",
+     "descricao": "Ela mostra o ritual da manhã com Souly antes do treino. Formato de rotina, curto e direto, que conversa com quem busca bem-estar.",
+     "referencia": {
+      "marca": "Akmos",
+      "titulo": "Cuidado que começa de dentro",
+      "youtube": "s43TG2DlkMk",
+      "creator": "stephany"
+     }
+    },
+    {
+     "titulo": "Lanche dos gêmeos com superalimento",
+     "descricao": "Ele prepara um lanche saudável para os meninos com Souly e eles aprovam (ou não!) na hora. Reação real de criança prende a atenção.",
+     "referencia": {
+      "marca": "AllNutri",
+      "titulo": "Lanche especial para os filhos",
+      "youtube": "e0_ei6Qbof0",
+      "creator": "gabriel"
+     }
+    }
+   ],
+   "logo": "https://acdn-us.mitiendanube.com/stores/003/284/631/themes/common/logo-666142165-1686147558-dfc356e5c359450cb6461087f12897891686147558-320-0.webp",
+   "cor_marca": "#7A9A1A"
+  },
+  {
+   "slug": "growth",
+   "marca": "Growth Supplements",
+   "para_quem": "dupla",
+   "tabela": "dupla",
+   "validade": "14/12/2026",
+   "titulo": "Growth na rotina de uma <em>família de atletas</em>",
+   "abertura": "Somos o Gabriel e a Stephany, casal de criadores UGC do litoral de SP e pais de gêmeos que treinam CrossFit. Treinamos juntos, e o Gabriel ainda nada e corre. Com a gente, a Growth chega no público masculino e no feminino ao mesmo tempo.",
+   "ideias": [
+    {
+     "titulo": "Kit Growth de presente de Natal",
+     "descricao": "Um troca com o outro um kit Growth de presente e já usa no treino do dia seguinte. Gancho de presente para quem treina, ideal para dezembro.",
+     "referencia": {
+      "marca": "MOVE",
+      "titulo": "Presente de Dia das Mães",
+      "youtube": "_lFoq8jQJjk",
+      "creator": "stephany"
+     }
+    },
+    {
+     "titulo": "Linha Endurance no longão do litoral",
+     "descricao": "Corrida longa no calor com a linha Endurance, mostrando energia e hidratação no treino de verdade. Conversa com quem tem prova como meta do ano novo.",
+     "referencia": {
+      "marca": "Pacer",
+      "titulo": "Look completo para correr",
+      "youtube": "F2XzYBlR3no",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "Pós-treino em família no box",
+     "descricao": "Os quatro no box: pai, mãe e os gêmeos. No fim, o lanche com barrinha Growth. Mostra que a marca é de todo mundo que treina, de qualquer idade.",
+     "referencia": {
+      "marca": "Cross Caraguá",
+      "titulo": "Dia de treino com os filhos",
+      "youtube": "J9BgrTvQS5s",
+      "creator": "gabriel"
+     }
+    }
+   ],
+   "logo": "https://www.gsuplementos.com.br/_nuxt/img/logo.b3d268e.svg",
+   "cor_marca": "#009EDF"
+  },
+  {
+   "slug": "vankoff",
+   "marca": "Vankoff",
+   "para_quem": "gabriel",
+   "tabela": "gabriel",
+   "validade": "14/12/2026",
+   "titulo": "Vankoff do box <em>até a ceia</em>",
+   "abertura": "Sou o Gabriel, pai de gêmeos, faço CrossFit, corro e nado aqui no litoral de SP. Passo o dia indo do treino pro trabalho e pra praia com os meninos, e é exatamente esse caminho que quero mostrar com as peças da Vankoff.",
+   "o_que_vi": "O “escolha bem as suas dificuldades” e a pegada sport chic: peça que vai do treino pro dia a dia sem trocar de roupa. É bem assim que eu vivo, e é isso que vende em anúncio.",
+   "cor_marca": "#ffffff",
+   "escopo_intro": "Respondendo o que vocês perguntaram no direct. O pagamento é só em dinheiro: as peças vêm para a gravação.",
+   "escopo": [
+    {
+     "pergunta": "1 vídeo UGC de até 30s",
+     "resposta": "R$ 250",
+     "detalhe": "Roteiro aprovado antes de gravar e até 2 rodadas de ajuste."
+    },
+    {
+     "pergunta": "O mesmo vídeo com 3 ganchos diferentes",
+     "resposta": "R$ 300",
+     "detalhe": "R$ 250 do vídeo + R$ 50 por mais 2 ganchos, para testar qual abertura performa melhor."
+    },
+    {
+     "pergunta": "Uso em anúncio pago no Meta (90 dias)",
+     "resposta": "Já incluso",
+     "detalhe": "Sem custo à parte."
+    },
+    {
+     "pergunta": "Prazo de entrega",
+     "resposta": "Até 5 dias úteis",
+     "detalhe": "Contando a partir do recebimento das peças."
+    },
+    {
+     "pergunta": "Pagamento",
+     "resposta": "Até 48h após a entrega aprovada",
+     "detalhe": "Vocês enviam as peças que vão aparecer no vídeo; o pagamento não é feito em peças."
+    }
+   ],
+   "ideias": [
+    {
+     "titulo": "Do box até a ceia com a mesma peça",
+     "descricao": "Treino às 6h, levo os meninos, trabalho e chego na ceia de Natal sem trocar de roupa. Gancho: “escolhi bem a minha dificuldade: dois filhos e um WOD por dia”.",
+     "referencia": {
+      "marca": "ALLBRVE",
+      "titulo": "Roupa de treino que funciona",
+      "youtube": "K5PJ2k66Vew",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "Presente de Natal pro pai que não para",
+     "descricao": "Minha esposa me dá a Vankoff de presente e eu estreio no treino do dia seguinte. Formato de presente + teste real, ótimo para a reta final de compras de Natal.",
+     "referencia": {
+      "marca": "Pacer",
+      "titulo": "Look completo para correr",
+      "youtube": "F2XzYBlR3no",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "Teste no WOD pesado",
+     "descricao": "Burpee, corrida e calor do litoral: mostro como a peça fica depois do treino. Gravo 3 aberturas diferentes do mesmo vídeo para vocês testarem no anúncio.",
+     "referencia": {
+      "marca": "Minimal Club",
+      "titulo": "Parei de comprar camiseta barata",
+      "youtube": "iLZZp6H5Q8w",
+      "creator": "gabriel"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "drpeanut",
+   "marca": "Dr. Peanut",
+   "para_quem": "gabriel",
+   "tabela": "gabriel",
+   "validade": "16/12/2026",
+   "titulo": "Dr. Peanut na mesa de um <em>pai que treina</em>",
+   "abertura": "Sou o Gabriel, pai de gêmeos, faço CrossFit, corro e nado no litoral de SP, e cozinho quase tudo em casa. A pasta de amendoim entra fácil nesse dia a dia, do pós-treino ao lanche dos meninos, e é isso que quero mostrar nos vídeos da Dr. Peanut.",
+   "ideias": [
+    {
+     "titulo": "O pós-treino de quem não tem tempo",
+     "descricao": "Termino o treino no box, vou direto para a cozinha e monto o pós-treino com a pasta. Vídeo rápido, com o gancho: “o que eu como depois do treino quando preciso buscar os meninos em 20 minutos”.",
+     "referencia": {
+      "marca": "Confit Suplementos",
+      "titulo": "Pré-treino para os dias pesados",
+      "youtube": "1e2y9DR7YrY",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "O lanche dos meninos com a pasta",
+     "descricao": "Preparo o lanche dos gêmeos em casa, com a pasta de amendoim como estrela. Formato receita rápida, mostrando o passo a passo e a reação dos meninos, do jeito que acontece aqui em casa.",
+     "referencia": {
+      "marca": "AllNutri",
+      "titulo": "Lanche especial para os filhos",
+      "youtube": "e0_ei6Qbof0",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "Receita simples de domingo com a Dr. Peanut",
+     "descricao": "Uma receita caseira de domingo, pão ou sobremesa, usando a pasta como ingrediente. Vídeo na cozinha, com passo a passo curto e um gancho de “3 ingredientes”, ótimo para anúncio.",
+     "referencia": {
+      "marca": "Rap10",
+      "titulo": "Receita com Rap10 Fibras",
+      "youtube": "tFp2kcK6eMs",
+      "creator": "gabriel"
+     }
+    }
+   ],
+   "logo": "https://www.drpeanut.com.br/dr-peanut-logo.png",
+   "logo_original": true,
+   "cor_marca": "#E8731A",
+   "contato_nome": "Pessoal do marketing"
+  }
+ ],
+ "whatsapp": {
+  "numero": "5511976311538",
+  "exibir": "WhatsApp (11) 97631-1538",
+  "email": "ugcgabrielcardoso@gmail.com"
+ },
+ "por_tema": {
+  "gabriel": {
+   "nome": "Gabriel Cardoso",
+   "creators": [
+    "gabriel"
+   ],
+   "og_foto": "foto-capa.jpg",
+   "numeros": [
+    {
+     "valor": "+200",
+     "rotulo": "conteúdos entregues"
+    },
+    {
+     "valor": "+50",
+     "rotulo": "marcas atendidas"
+    },
+    {
+     "valor": "244 mil",
+     "rotulo": "views no melhor reels"
+    }
+   ],
+   "marcas": [
+    "Perplexity",
+    "Banco Inter",
+    "OLX",
+    "Webmotors",
+    "Brinox",
+    "Rasco",
+    "Minimal Club",
+    "Pacer",
+    "Kevland",
+    "Confit",
+    "Nutrado",
+    "Rap10",
+    "Shell Box",
+    "Coza"
+   ]
+  },
+  "stephany": {
+   "nome": "Stephany Santos",
+   "creators": [
+    "stephany"
+   ],
+   "og_foto": "steph-capa.jpg",
+   "numeros": [
+    {
+     "valor": "+100",
+     "rotulo": "vídeos entregues"
+    },
+    {
+     "valor": "+90",
+     "rotulo": "marcas atendidas"
+    },
+    {
+     "valor": "1,6 mi",
+     "rotulo": "views no maior vídeo"
+    }
+   ],
+   "marcas": [
+    "Pink Perfect",
+    "L'Oréal Paris",
+    "Under Armour",
+    "Dove",
+    "Sallve",
+    "Magalu",
+    "Eudora",
+    "ALLBRVE",
+    "TNC",
+    "Kaisan",
+    "Dermage",
+    "Lojão do Brás",
+    "Toda Up",
+    "Akmos"
+   ]
+  },
+  "dupla": {
+   "nome": "Gabriel & Stephany",
+   "creators": [
+    "gabriel",
+    "stephany"
+   ],
+   "og_foto": "foto-capa.jpg",
+   "numeros": [
+    {
+     "valor": "+300",
+     "rotulo": "conteúdos entregues"
+    },
+    {
+     "valor": "2",
+     "rotulo": "creators, 1 família que treina"
+    },
+    {
+     "valor": "1,6 mi",
+     "rotulo": "views no maior vídeo"
+    }
+   ],
+   "marcas": [
+    "Perplexity",
+    "L'Oréal Paris",
+    "Under Armour",
+    "Banco Inter",
+    "Dove",
+    "Magalu",
+    "OLX",
+    "Brinox",
+    "Rasco",
+    "Sallve",
+    "ALLBRVE",
+    "Confit",
+    "Pink Perfect",
+    "Minimal Club"
+   ]
+  }
+ }
 }
