@@ -548,12 +548,12 @@
       "abertura": "Sou o Gabriel, pai de gêmeos, faço CrossFit, corro e nado no litoral de SP. Cabelo e barba passam por muito suor e muita praia aqui, e é nesse dia a dia que quero mostrar a Modeladora Premium nos vídeos da Brabo's.",
       "ideias": [
         {
-          "titulo": "Do box ao cabelo no lugar",
-          "descricao": "Termino o treino, saio do banho e modelo cabelo e barba com a Modeladora Premium antes de levar os meninos. Vídeo rápido, com o gancho: \"como eu me arrumo em 5 minutos depois do treino\".",
+          "titulo": "Cuidado masculino no dia a dia",
+          "descricao": "Mostro o meu kit de cuidado masculino no banho depois do treino e modelo cabelo e barba com a Modeladora Premium antes de levar os meninos. Vídeo rápido, com o gancho: \"como eu me arrumo em 5 minutos depois do treino\".",
           "referencia": {
-            "marca": "Cross Caraguá",
-            "titulo": "Dia de treino com os filhos",
-            "youtube": "J9BgrTvQS5s",
+            "marca": "Féruz",
+            "titulo": "Kit de cuidados masculinos",
+            "youtube": "KjmHwo6pR7Y",
             "creator": "gabriel"
           }
         },
@@ -571,15 +571,58 @@
           "titulo": "Praia, suor e cabelo firme",
           "descricao": "Nado no mar, corro na praia e testo a fixação da pomada no calor do litoral. Vídeo mostrando o antes, o meio do treino e o resultado no fim do dia, sem cara de propaganda.",
           "referencia": {
-            "marca": "Pacer",
-            "titulo": "Look completo para correr",
-            "youtube": "F2XzYBlR3no",
+            "marca": "Hurden",
+            "titulo": "Sabonete Rainforest Breeze",
+            "youtube": "nGeO3TjKH4M",
             "creator": "gabriel"
           }
         }
       ],
       "cor_marca": "#1F3D2B",
       "contato_nome": "Equipe de parcerias"
+    },
+    {
+      "slug": "tiasonia",
+      "marca": "Tia Sônia",
+      "para_quem": "gabriel",
+      "tabela": "gabriel",
+      "validade": "17/12/2026",
+      "titulo": "A Tia Sônia na mesa de um <em>pai que treina</em>",
+      "abertura": "Sou o Gabriel, pai de gêmeos, faço CrossFit, corro e nado no litoral de SP, e cozinho quase tudo em casa. Alimento saudável entra fácil no meu dia a dia, do café da manhã ao lanche dos meninos, e é isso que quero mostrar nos vídeos da Tia Sônia.",
+      "ideias": [
+        {
+          "titulo": "O café da manhã da família",
+          "descricao": "Monto o café da manhã aqui de casa com os produtos da Tia Sônia, antes de levar os meninos para o box. Formato receita rápida, mostrando o passo a passo do jeito que acontece aqui.",
+          "referencia": {
+            "marca": "Rap10",
+            "titulo": "Rap10 Fit na cozinha",
+            "youtube": "ihM_CBxbRJo",
+            "creator": "gabriel"
+          }
+        },
+        {
+          "titulo": "O lanche saudável dos meninos",
+          "descricao": "Preparo o lanche dos gêmeos com os produtos da marca como estrela, mostrando a reação deles. Vídeo curto, com cara de pai de verdade cozinhando, ótimo para anúncio.",
+          "referencia": {
+            "marca": "AllNutri",
+            "titulo": "Lanche especial para os filhos",
+            "youtube": "e0_ei6Qbof0",
+            "creator": "gabriel"
+          }
+        },
+        {
+          "titulo": "O pós-treino de quem não tem tempo",
+          "descricao": "Termino o treino, vou direto para a cozinha e monto o pós-treino com a Tia Sônia. Gancho: \"o que eu como depois do treino quando preciso buscar os meninos em 20 minutos\".",
+          "referencia": {
+            "marca": "Confit Suplementos",
+            "titulo": "Pré-treino para os dias pesados",
+            "youtube": "1e2y9DR7YrY",
+            "creator": "gabriel"
+          }
+        }
+      ],
+      "cor_marca": "#2E7D32",
+      "contato_nome": "Caique"
     }
   ],
   "whatsapp": {
