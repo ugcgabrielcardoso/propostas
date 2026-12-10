@@ -494,6 +494,49 @@
    "logo_original": true,
    "cor_marca": "#E8731A",
    "contato_nome": "Pessoal do marketing"
+  },
+  {
+   "slug": "verococo",
+   "marca": "Vero Coco",
+   "para_quem": "dupla",
+   "tabela": "dupla",
+   "validade": "17/12/2026",
+   "titulo": "Vero Coco na hidratação de um <em>casal que treina</em>",
+   "abertura": "Somos o Gabriel e a Stephany, casal de criadores UGC do litoral de SP e pais de gêmeos. Treinamos CrossFit juntos, corremos e vamos à praia o ano todo, então água de coco entra fácil no nosso dia a dia.",
+   "ideias": [
+    {
+     "titulo": "A hidratação do pós-treino no box",
+     "descricao": "Ele termina o treino e abre a Vero Coco com o suor ainda escorrendo. Vídeo direto, com o gancho: “o que eu bebo depois do WOD em vez de isotônico”. Formato simples que funciona muito bem em anúncio.",
+     "referencia": {
+      "marca": "Confit Suplementos",
+      "titulo": "Pré-treino para os dias pesados",
+      "youtube": "1e2y9DR7YrY",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "Corrida na orla com a Vero Coco",
+     "descricao": "Ela mostra a corrida de manhã na praia e a Vero Coco na volta, como parte do ritual de cuidado. Rotina curta e leve, para quem busca bem-estar.",
+     "referencia": {
+      "marca": "Peak Beauty",
+      "titulo": "No ritmo da corredora",
+      "youtube": "TZjfbuuhCkc",
+      "creator": "stephany"
+     }
+    },
+    {
+     "titulo": "Verão no litoral com os meninos",
+     "descricao": "Dia de praia com os gêmeos e a Vero Coco na mochila, em um vídeo leve de verão com a família. Reação real, sem roteiro engessado.",
+     "referencia": {
+      "marca": "Jui",
+      "titulo": "Refri sem peso na consciência",
+      "youtube": "5p9ms-hJ7hU",
+      "creator": "stephany"
+     }
+    }
+   ],
+   "cor_marca": "#2E8B57",
+   "contato_nome": "Barbara"
   }
  ],
  "whatsapp": {
