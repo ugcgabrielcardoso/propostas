@@ -665,6 +665,48 @@
         }
       ],
       "cor_marca": "#F26B3A"
+    },
+    {
+      "slug": "ordene",
+      "marca": "Ordene",
+      "para_quem": "gabriel",
+      "tabela": "gabriel",
+      "validade": "18/12/2026",
+      "titulo": "A Ordene na casa de um <em>pai de gêmeos que cozinha e treina</em>",
+      "abertura": "Sou o Gabriel, criador UGC do litoral de SP, pai de gêmeos, treino CrossFit e cozinho tudo em casa. Com dois meninos, casa organizada é o que faz o dia render, então os organizadores da Ordene entram fácil na minha rotina, em vídeos de antes e depois feitos aqui em casa.",
+      "ideias": [
+        {
+          "titulo": "Antes e depois do armário dos meninos",
+          "descricao": "O armário bagunçado com roupa de dois gêmeos e a transformação com os organizadores da Ordene, da bagunça ao tudo no lugar. Vídeo de antes e depois com o gancho: “como eu organizo o armário de dois meninos”.",
+          "referencia": {
+            "marca": "KaixaBox",
+            "titulo": "Caixa organizadora fácil de montar",
+            "youtube": "DKtZb8UMA8k",
+            "creator": "gabriel"
+          }
+        },
+        {
+          "titulo": "Despensa e cozinha organizadas para a ceia de Natal",
+          "descricao": "Eu organizando a despensa e a cozinha antes da ceia, com a Ordene deixando tudo à mão. Quem cozinha em casa entende na hora o valor de cada coisa no lugar.",
+          "referencia": {
+            "marca": "Coza",
+            "titulo": "Pia organizada com a Coza",
+            "youtube": "rsfdE79vnE8",
+            "creator": "gabriel"
+          }
+        },
+        {
+          "titulo": "Presente de Natal que arruma a casa",
+          "descricao": "Eu abrindo e montando o organizador como presente de Natal, mostrando em uso real como ele resolve o espaço. Formato direto de unboxing e uso, bom para anúncio de fim de ano.",
+          "referencia": {
+            "marca": "Move",
+            "titulo": "Montando o equipamento em casa",
+            "youtube": "OAe2X5mxplQ",
+            "creator": "gabriel"
+          }
+        }
+      ],
+      "cor_marca": "#2E9E6B"
     }
   ],
   "whatsapp": {
