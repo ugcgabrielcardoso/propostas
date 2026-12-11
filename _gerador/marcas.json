@@ -623,6 +623,48 @@
       ],
       "cor_marca": "#2E7D32",
       "contato_nome": "Caique"
+    },
+    {
+      "slug": "ollie",
+      "marca": "Ollie",
+      "para_quem": "stephany",
+      "tabela": "stephany",
+      "validade": "18/12/2026",
+      "titulo": "Ollie no dia de uma <em>mãe de gêmeos que treina</em>",
+      "abertura": "Sou a Stephany, criadora UGC do litoral de SP e mãe de gêmeos. Treino CrossFit, corro e vou à praia o ano todo, então protetor solar é item diário aqui em casa. Vi o OllieBus rodando o Brasil e quis mostrar a Ollie do jeito que ela aparece na minha vida.",
+      "ideias": [
+        {
+          "titulo": "Protetor solar na ida pra praia com os meninos",
+          "descricao": "A mochila da praia sendo arrumada, o protetor passado nos gêmeos e em mim antes de sair de casa. Vídeo leve, com cara de dia real de verão no litoral e o gancho: “o que nunca falta na nossa mochila”.",
+          "referencia": {
+            "marca": "Pink Perfect",
+            "titulo": "Mãe de gêmeos e autocuidado",
+            "youtube": "H17vc4815pQ",
+            "creator": "stephany"
+          }
+        },
+        {
+          "titulo": "Pele protegida no treino e na corrida ao ar livre",
+          "descricao": "Eu saindo para correr na orla de manhã, com o protetor como primeiro passo do treino. Formato curto que mostra a textura, o uso e o motivo de não pular essa etapa.",
+          "referencia": {
+            "marca": "Peak Beauty",
+            "titulo": "No ritmo da corredora",
+            "youtube": "TZjfbuuhCkc",
+            "creator": "stephany"
+          }
+        },
+        {
+          "titulo": "Skincare simples antes de sair de casa",
+          "descricao": "Minha rotina de pele rápida de manhã, com a Ollie como o passo que fecha tudo. Vídeo direto, bom para anúncio de quem quer praticidade.",
+          "referencia": {
+            "marca": "Pink Perfect",
+            "titulo": "Glass skin em 1 passo",
+            "youtube": "cYulgru3DZ8",
+            "creator": "stephany"
+          }
+        }
+      ],
+      "cor_marca": "#F26B3A"
     }
   ],
   "whatsapp": {
