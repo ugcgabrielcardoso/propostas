@@ -707,6 +707,133 @@
         }
       ],
       "cor_marca": "#2E9E6B"
+    },
+    {
+      "slug": "toyster",
+      "marca": "Toyster",
+      "para_quem": "gabriel",
+      "tabela": "gabriel",
+      "validade": "22/12/2026",
+      "titulo": "A Toyster na mesa de um <em>pai de gêmeos meninos</em>",
+      "abertura": "Sou o Gabriel, criador UGC do litoral de SP e pai de gêmeos meninos que vivem pedindo jogo novo. Vi o Desafio do Equilíbrio, com uma pose diferente a cada rodada, e achei a cara da minha mesa. Com o Natal chegando, dá pra mostrar o jogo em uso de verdade, com os gêmeos disputando.",
+      "ideias": [
+        {
+          "titulo": "Desafio do Equilíbrio: pai contra os gêmeos",
+          "descricao": "Eu e os meninos disputando o jogo na mesa de casa, uma pose diferente a cada rodada e quem perde paga a prenda. Vídeo de reação e risada, com o gancho: “o jogo que fez meus gêmeos largarem a tela”.",
+          "referencia": {
+            "marca": "Cross Caraguá",
+            "titulo": "Dia de treino com os filhos",
+            "youtube": "J9BgrTvQS5s",
+            "creator": "gabriel"
+          }
+        },
+        {
+          "titulo": "Presente de Natal: abrindo e jogando",
+          "descricao": "Eu abrindo a caixa como presente de Natal e explicando as regras em 30 segundos, direto para a primeira partida. Formato de unboxing e uso, bom para anúncio de fim de ano.",
+          "referencia": {
+            "marca": "Move",
+            "titulo": "Montando o equipamento em casa",
+            "youtube": "OAe2X5mxplQ",
+            "creator": "gabriel"
+          }
+        },
+        {
+          "titulo": "O jogo que vira tarde em família",
+          "descricao": "Um domingo em casa com os gêmeos e o jogo no centro, mostrando como ele ocupa a tarde inteira sem tela. Conta a história de pai, do jeito que acontece aqui.",
+          "referencia": {
+            "marca": "AllNutri",
+            "titulo": "Lanche especial para os filhos",
+            "youtube": "e0_ei6Qbof0",
+            "creator": "gabriel"
+          }
+        }
+      ],
+      "cor_marca": "#E4572E"
+    },
+    {
+      "slug": "emma",
+      "marca": "Emma Colchões",
+      "para_quem": "dupla",
+      "tabela": "dupla",
+      "validade": "22/12/2026",
+      "titulo": "A Emma na casa de um <em>casal que treina cedo e cuida de gêmeos</em>",
+      "abertura": "Somos o Gabriel e a Stephany, criadores UGC do litoral de SP, pais de gêmeos meninos. Treinamos CrossFit juntos e acordamos cedo, então o sono é o que sustenta o dia de quem cuida de dois meninos. Vimos os 100 noites para testar a Emma e quisemos mostrar o colchão na nossa rotina.",
+      "ideias": [
+        {
+          "titulo": "O casal que treina cedo e dorme bem",
+          "descricao": "Acordar cedo, ir pro treino e voltar pra cuidar dos gêmeos: o vídeo mostra por que a noite de sono pesa na nossa rotina e onde o colchão da Emma entra. Gancho: “como a gente aguenta treinar às 5h com dois meninos”.",
+          "referencia": {
+            "marca": "Cross Caraguá",
+            "titulo": "Dia de treino com os filhos",
+            "youtube": "J9BgrTvQS5s",
+            "creator": "gabriel"
+          }
+        },
+        {
+          "titulo": "As 100 noites: o que mudou no nosso sono",
+          "descricao": "A Stephany contando noite a noite o teste dos 100 dias em casa, com antes e depois da rotina de sono e do cansaço. Formato de depoimento direto, bom para anúncio.",
+          "referencia": {
+            "marca": "Pink Perfect",
+            "titulo": "Mãe de gêmeos e autocuidado",
+            "youtube": "H17vc4815pQ",
+            "creator": "stephany"
+          }
+        },
+        {
+          "titulo": "Colchão novo chegando em casa",
+          "descricao": "Eu abrindo e montando o colchão no quarto, com os gêmeos testando em cima, mostrando em uso real como ele chega e como é fácil de instalar. Formato de unboxing, ideal para a época de fim de ano.",
+          "referencia": {
+            "marca": "Move",
+            "titulo": "Montando o equipamento em casa",
+            "youtube": "OAe2X5mxplQ",
+            "creator": "gabriel"
+          }
+        }
+      ],
+      "cor_marca": "#F58220"
+    },
+    {
+      "slug": "pacco",
+      "marca": "PACCO",
+      "para_quem": "gabriel",
+      "tabela": "gabriel",
+      "validade": "22/12/2026",
+      "contato_nome": "Giulia",
+      "titulo": "A PACCO no dia a dia de um <em>pai que treina e corre</em>",
+      "abertura": "Sou o Gabriel, criador UGC do litoral de SP, pai de gêmeos, treino CrossFit, nado e corro. Garrafa e copo térmico vão comigo pra todo lado, do box à praia, então a PACCO entra fácil nos meus vídeos, do jeito que acontece no meu dia.",
+      "ideias": [
+        {
+          "titulo": "Do box à praia com a garrafa",
+          "descricao": "Um dia de treino de CrossFit e de corrida com a garrafa na mão, mostrando como ela mantém a água gelada do primeiro ao último exercício. Gancho: “a garrafa que aguenta meu dia inteiro”.",
+          "referencia": {
+            "marca": "Cross Caraguá",
+            "titulo": "Dia de treino com os filhos",
+            "youtube": "J9BgrTvQS5s",
+            "creator": "gabriel"
+          }
+        },
+        {
+          "titulo": "Corrida e natação sem esquecer da hidratação",
+          "descricao": "Eu me preparando para correr ou nadar, enchendo a garrafa e levando para o treino, com o produto em uso do começo ao fim. Formato de rotina de esporte, bom para anúncio.",
+          "referencia": {
+            "marca": "Pacer",
+            "titulo": "Look completo para correr",
+            "youtube": "F2XzYBlR3no",
+            "creator": "gabriel"
+          }
+        },
+        {
+          "titulo": "Presente de Natal que dura o ano todo",
+          "descricao": "Eu abrindo a garrafa ou o copo como presente de Natal e mostrando em uso real por que é um presente útil. Formato direto de unboxing e uso, bom para anúncio de fim de ano.",
+          "referencia": {
+            "marca": "Move",
+            "titulo": "Montando o equipamento em casa",
+            "youtube": "OAe2X5mxplQ",
+            "creator": "gabriel"
+          }
+        }
+      ],
+      "cor_marca": "#1F1F1F"
     }
   ],
   "whatsapp": {
