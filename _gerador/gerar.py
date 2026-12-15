@@ -318,7 +318,7 @@ def pagina(m):
     <h2>Escolha o formato que <em>cabe no plano</em> de vocês</h2>
     <p class="intro">Todos os vídeos já incluem roteiro aprovado antes da gravação, legendas, <strong>até 2 rodadas de ajuste</strong> e <strong>6 meses de direito de uso em anúncios</strong>.</p>
     <div class="pacotes">{pacotes(m['tabela'])}</div>
-    <p class="validade">Valores válidos até {e(m['validade'])}</p>
+    <p class="validade">{e(m['nota_valores']) if m.get('nota_valores') else 'Valores válidos até ' + e(m['validade'])}</p>
   </div>
 </section>
 
