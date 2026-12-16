@@ -944,6 +944,179 @@
      }
     }
    ]
+  },
+  {
+   "slug": "cora",
+   "marca": "Cora",
+   "para_quem": "gabriel",
+   "tabela": "gabriel",
+   "validade": "23/12/2026",
+   "contato_nome": "Equipe da Cora",
+   "titulo": "Cora no dia a dia de quem <em>empreende</em>",
+   "abertura": "Sou o Gabriel, criador UGC do litoral de SP e pai de gêmeos. Já gravei para apps de finanças e tecnologia, como Banco Inter, Dinde, Quita Boletos e MaisMei, sempre explicando de um jeito simples o que o produto resolve na vida de quem tem pouco tempo.",
+   "cor_marca": "#fe3e6d",
+   "ideias": [
+    {
+     "titulo": "A conta da empresa resolvida no celular",
+     "descricao": "Eu gravando com o app aberto na tela, mostrando em poucos passos como o dia de quem empreende fica mais leve sem filas nem burocracia. Gancho: “como resolver a parte financeira do negócio antes de buscar os meninos na escola”.",
+     "referencia": {
+      "marca": "Banco Inter",
+      "titulo": "Super App do Inter",
+      "youtube": "gEiRrIFmOvg",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "Quem empreende não tem tempo a perder",
+     "descricao": "Vídeo de rotina de quem toca o próprio negócio e precisa de banco simples: manhã no treino, tarde trabalhando e as contas resolvidas pelo app. Formato direto, bom para anúncio.",
+     "referencia": {
+      "marca": "MaisMei",
+      "titulo": "App para quem é MEI",
+      "youtube": "PWqx6DdzwxI",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "Controle sem aperto",
+     "descricao": "Mostro na tela como acompanhar o que entra e o que sai, com linguagem de conversa e sem termo difícil. Funciona bem para quem ainda não conhece a conta digital.",
+     "referencia": {
+      "marca": "Dinde",
+      "titulo": "Controle dos gastos pelo app",
+      "youtube": "M-hKsixi7Yw",
+      "creator": "gabriel"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "pneustore",
+   "marca": "Pneustore",
+   "para_quem": "gabriel",
+   "tabela": "gabriel",
+   "validade": "23/12/2026",
+   "contato_nome": "Equipe da Pneustore",
+   "titulo": "Pneustore na estrada de um <em>pai de gêmeos</em>",
+   "abertura": "Sou o Gabriel, criador UGC do litoral de SP e pai de gêmeos. Viajo com frequência do litoral para São Paulo com a família, e justo agora preciso trocar os pneus do meu carro. É essa situação real que quero mostrar nos vídeos da Pneustore.",
+   "o_que_vi": "No site de vocês, o desconto no Pix e o parcelamento em até 24x no cartão. Isso dá um gancho forte de anúncio para quem precisa trocar o pneu sem apertar o orçamento.",
+   "cor_marca": "#ff6a00",
+   "ideias": [
+    {
+     "titulo": "A troca de pneu antes da viagem do litoral",
+     "descricao": "Eu mostrando a escolha do pneu pelo site, o que olhei antes de comprar e a viagem de família logo depois. Gancho: “pneu gasto com dois filhos no carro: eu não arrisco”.",
+     "referencia": {
+      "marca": "Coala + Webmotors",
+      "titulo": "Cuidados com o carro",
+      "youtube": "Ab4KBpieKLg",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "Comprar pneu online sem sair de casa",
+     "descricao": "Passo a passo na tela: escolher medida, ver o preço no Pix ou parcelado e receber. Formato direto de demonstração, ótimo para anúncio de compra.",
+     "referencia": {
+      "marca": "Loovi",
+      "titulo": "Seguro do carro pelo app",
+      "youtube": "XbahFWd88eo",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "Sem burocracia e sem surpresa",
+     "descricao": "Vídeo curto que responde as dúvidas de quem nunca comprou pneu pela internet: prazo, instalação e garantia, do jeito de quem conta para um amigo.",
+     "referencia": {
+      "marca": "Loovi",
+      "titulo": "Seguro sem burocracia",
+      "youtube": "jwa--vb__Bg",
+      "creator": "gabriel"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "oceane",
+   "marca": "Océane",
+   "para_quem": "stephany",
+   "tabela": "stephany",
+   "validade": "23/12/2026",
+   "contato_nome": "Equipe da Océane",
+   "titulo": "Océane na rotina de uma <em>mãe de gêmeos</em>",
+   "abertura": "Sou a Stephany, criadora UGC do litoral de SP, mãe de gêmeos, e treino CrossFit com o Gabriel. Gosto de maquiagem e skincare práticos, que cabem num dia corrido, e é isso que quero mostrar nos vídeos da Océane.",
+   "cor_marca": "#c2185b",
+   "ideias": [
+    {
+     "titulo": "A make da ceia de Natal em poucos minutos",
+     "descricao": "Maquiagem rápida para a noite de Natal feita entre o preparo da ceia e os meninos, com produtos da Océane. Formato passo a passo curto, bom para a reta final de compras.",
+     "referencia": {
+      "marca": "Pink Perfect",
+      "titulo": "5 hacks que mudaram minha pele",
+      "youtube": "YF-XJ0gWEKo",
+      "creator": "stephany"
+     }
+    },
+    {
+     "titulo": "Skincare depois do treino e da praia",
+     "descricao": "Rotina de pele depois do CrossFit ou da praia no verão, mostrando o antes e o depois do cuidado. Funciona bem para quem treina e quer pele simples.",
+     "referencia": {
+      "marca": "Peak Beauty",
+      "titulo": "No ritmo da corredora",
+      "youtube": "TZjfbuuhCkc",
+      "creator": "stephany"
+     }
+    },
+    {
+     "titulo": "Autocuidado entre o treino e a correria",
+     "descricao": "Minha rotina de autocuidado de mãe de gêmeos, em poucos minutos e com poucos produtos. Conteúdo próximo, de quem vive o dia corrido.",
+     "referencia": {
+      "marca": "Pink Perfect",
+      "titulo": "Mãe de gêmeos e autocuidado",
+      "youtube": "H17vc4815pQ",
+      "creator": "stephany"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "alwaysfit",
+   "marca": "Always Fit",
+   "para_quem": "gabriel",
+   "tabela": "gabriel",
+   "validade": "23/12/2026",
+   "contato_nome": "Equipe da Always Fit",
+   "titulo": "Always Fit na rotina de quem <em>treina todo dia</em>",
+   "abertura": "Sou o Gabriel, criador UGC do litoral de SP, pai de gêmeos, treino CrossFit, nado e corro. Suplemento e vitamina entram no meu dia do pós-treino ao café da manhã dos meninos, e é isso que quero mostrar nos vídeos da Always Fit.",
+   "cor_marca": "#e11d48",
+   "ideias": [
+    {
+     "titulo": "O pós-treino de quem não tem tempo",
+     "descricao": "Termino o treino no box e já preparo o pós-treino com o produto, antes de buscar os meninos. Vídeo rápido com gancho de rotina.",
+     "referencia": {
+      "marca": "Confit Suplementos",
+      "titulo": "Pré-treino para os dias pesados",
+      "youtube": "1e2y9DR7YrY",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "Suplemento na rotina de um pai de gêmeos",
+     "descricao": "Um dia comum entre treino, trabalho e filhos, com o suplemento entrando de forma natural em cada momento. Formato de rotina, bom para anúncio.",
+     "referencia": {
+      "marca": "Nutrado",
+      "titulo": "Suplementação na rotina",
+      "youtube": "6zc-LsDemq8",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "Qual produto para cada objetivo",
+     "descricao": "Explico de forma simples qual produto escolho para cada objetivo de treino, na linguagem de quem pratica esporte de verdade.",
+     "referencia": {
+      "marca": "Confit Suplementos",
+      "titulo": "Suplementos para cada objetivo",
+      "youtube": "BVP84G2giDo",
+      "creator": "gabriel"
+     }
+    }
+   ]
   }
  ],
  "whatsapp": {
