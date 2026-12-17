@@ -170,6 +170,37 @@
      "Entrega em 5 dias após o roteiro aprovado",
      "12 meses de permanência no feed e uso em mídia paga, sem custo extra pela collab"
     ]
+   },
+   {
+    "nome": "3 vídeos",
+    "preco": "R$ 720",
+    "argumento": "R$ 240 por vídeo",
+    "itens": [
+     "3 vídeos UGC editados",
+     "Roteiros de vocês, eu gravo",
+     "6 meses de uso em anúncios"
+    ]
+   },
+   {
+    "nome": "5 vídeos",
+    "preco": "R$ 1.150",
+    "recomendado": true,
+    "argumento": "R$ 230 por vídeo",
+    "itens": [
+     "5 vídeos UGC editados",
+     "Roteiros de vocês, eu gravo",
+     "6 meses de uso em anúncios"
+    ]
+   },
+   {
+    "nome": "10 vídeos",
+    "preco": "R$ 2.200",
+    "argumento": "R$ 220 por vídeo",
+    "itens": [
+     "10 vídeos UGC editados",
+     "Roteiros de vocês, eu gravo",
+     "6 meses de uso em anúncios"
+    ]
    }
   ],
   "gabriel_novo": [
@@ -1228,7 +1259,7 @@
    "tabela": "jacklinks",
    "validade": "24/12/2026",
    "contato_nome": "Yasmin",
-   "nota_valores": "Valor válido até 24/12/2026 · inclui a collab com @jacklinksbr e o uso por 12 meses",
+   "nota_valores": "Valores válidos até 24/12/2026 · o reels em collab inclui o uso por 12 meses · os pacotes de vídeos são para quem quer fechar mais conteúdos",
    "titulo": "Beef Bites no dia a dia de um <em>pai de gêmeos</em> que treina",
    "abertura": "Sou o Gabriel, criador UGC do litoral de SP e pai de gêmeos. Treino CrossFit, nado e corro, e um snack de proteína que cabe na mochila é exatamente o que eu procuro depois do treino. Preparei 3 ideias para apresentar e experimentar o lançamento Beef Bites, já pensando no formato de collab com o perfil oficial da Jack Link's.",
    "cor_marca": "#c8102e",
@@ -1237,9 +1268,9 @@
      "titulo": "Primeira mordida depois do CrossFit",
      "descricao": "Termino o treino no box, abro o Beef Bites ainda suado e conto na hora o que achei do sabor e da textura. Reação sincera, de quem realmente precisa de proteína depois do treino.",
      "referencia": {
-      "marca": "Nutrado",
-      "titulo": "Suplementação na rotina",
-      "youtube": "6zc-LsDemq8",
+      "marca": "Confit Suplementos",
+      "titulo": "Pré-treino para os dias pesados",
+      "youtube": "1e2y9DR7YrY",
       "creator": "gabriel"
      }
     },
@@ -1247,9 +1278,9 @@
      "titulo": "Na mochila da natação e da corrida",
      "descricao": "Mostro o snack saindo da mochila na volta da natação ou da corrida na orla, em cena de rotina, com a apresentação do produto e o que ele resolve no meu dia.",
      "referencia": {
-      "marca": "Baduca Natação",
-      "titulo": "Aula de natação com professor",
-      "youtube": "dGPypfjNCBM",
+      "marca": "Pacer",
+      "titulo": "Roupa de corrida",
+      "youtube": "Rpkn9cRZt-U",
       "creator": "gabriel"
      }
     },
@@ -1257,14 +1288,14 @@
      "titulo": "O lanche de proteína de um pai de gêmeos",
      "descricao": "Provando o Beef Bites com os meninos por perto, na correria da tarde, mostrando como um snack proteico entra na vida real de uma família que treina junta.",
      "referencia": {
-      "marca": "Cross Caraguá",
-      "titulo": "Dia de treino com os filhos",
-      "youtube": "J9BgrTvQS5s",
+      "marca": "AllNutri",
+      "titulo": "Lanche especial para os filhos",
+      "youtube": "e0_ei6Qbof0",
       "creator": "gabriel"
      }
     }
    ],
-   "intro_pacotes": "O vídeo inclui roteiro aprovado antes da gravação, legendas, <strong>até 2 rodadas de ajuste</strong> e <strong>12 meses de permanência no feed e uso em mídia paga</strong>, sem custo extra pela collab."
+   "intro_pacotes": "O reels em collab inclui roteiro aprovado antes da gravação, legendas, <strong>até 2 rodadas de ajuste</strong> e <strong>12 meses de permanência no feed e uso em mídia paga</strong>, sem custo extra pela collab. Para quem quer mais conteúdo, os pacotes abaixo baixam o valor de cada vídeo."
   },
   {
    "slug": "dermalog",
