@@ -1117,6 +1117,49 @@
      }
     }
    ]
+  },
+  {
+   "slug": "acquamix",
+   "marca": "Acquamix",
+   "para_quem": "gabriel",
+   "tabela": "gabriel",
+   "validade": "24/12/2026",
+   "contato_nome": "Vitor",
+   "titulo": "Acquamix no dia a dia de um <em>pai de gêmeos</em>",
+   "abertura": "Sou o Gabriel, criador UGC do litoral de SP e pai de gêmeos. Treino CrossFit, nado e corro, e cozinho tudo em casa. Uma água com gás gelada combina com o pós-treino, com o almoço em família e com o fim de tarde na praia, e é essa rotina que quero mostrar nos vídeos da Acquamix.",
+   "cor_marca": "#0ea5e9",
+   "ideias": [
+    {
+     "titulo": "O pós-treino com Acquamix",
+     "descricao": "Termino o treino no box e já pego a minha Acquamix gelada antes de buscar os meninos. Vídeo rápido, com gancho de rotina de quem treina.",
+     "referencia": {
+      "marca": "Nutrado",
+      "titulo": "Suplementação na rotina",
+      "youtube": "6zc-LsDemq8",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "Na mesa da família, sem complicação",
+     "descricao": "Eu cozinhando o almoço de domingo com os meninos por perto e a Acquamix entrando na mesa de forma natural. Formato de cena de casa, bom para anúncio.",
+     "referencia": {
+      "marca": "AllNutri",
+      "titulo": "Lanche especial para os filhos",
+      "youtube": "e0_ei6Qbof0",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "Fim de tarde na praia com a família",
+     "descricao": "Voltando da corrida na orla ou da praia com os meninos, com a Acquamix na mochila. Vídeo leve e de verão, para o público que busca refrescância.",
+     "referencia": {
+      "marca": "Cross Caraguá",
+      "titulo": "Dia de treino com os filhos",
+      "youtube": "J9BgrTvQS5s",
+      "creator": "gabriel"
+     }
+    }
+   ]
   }
  ],
  "whatsapp": {
