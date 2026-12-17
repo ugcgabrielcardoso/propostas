@@ -316,7 +316,7 @@ def pagina(m):
   <div class="wrap">
     <p class="rotulo">{'Para testar mais criativos' if m.get('escopo') else 'Pacotes e valores'}</p>
     <h2>Escolha o formato que <em>cabe no plano</em> de vocês</h2>
-    <p class="intro">Todos os vídeos já incluem roteiro aprovado antes da gravação, legendas, <strong>até 2 rodadas de ajuste</strong> e <strong>6 meses de direito de uso em anúncios</strong>.</p>
+    <p class="intro">{m['intro_pacotes'] if m.get('intro_pacotes') else 'Todos os vídeos já incluem roteiro aprovado antes da gravação, legendas, <strong>até 2 rodadas de ajuste</strong> e <strong>6 meses de direito de uso em anúncios</strong>.'}</p>
     <div class="pacotes">{pacotes(m['tabela'])}</div>
     <p class="validade">{e(m['nota_valores']) if m.get('nota_valores') else 'Valores válidos até ' + e(m['validade'])}</p>
   </div>

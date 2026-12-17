@@ -158,6 +158,20 @@
      "6 meses de uso em anúncios"
     ]
    }
+  ],
+  "jacklinks": [
+   {
+    "nome": "Reels em collab",
+    "preco": "R$ 250",
+    "recomendado": true,
+    "argumento": "1 vídeo de apresentação e experimentação do Beef Bites",
+    "itens": [
+     "1 reels em collab com @jacklinksbr",
+     "Roteiro aprovado antes da gravação",
+     "Entrega em 5 dias após o roteiro aprovado",
+     "12 meses de permanência no feed e uso em mídia paga, sem custo extra pela collab"
+    ]
+   }
   ]
  },
  "marcas": [
@@ -1156,6 +1170,94 @@
       "marca": "Cross Caraguá",
       "titulo": "Dia de treino com os filhos",
       "youtube": "J9BgrTvQS5s",
+      "creator": "gabriel"
+     }
+    }
+   ]
+  },
+  {
+   "slug": "jacklinks",
+   "marca": "Jack Link's",
+   "para_quem": "gabriel",
+   "tabela": "jacklinks",
+   "validade": "24/12/2026",
+   "contato_nome": "Yasmin",
+   "nota_valores": "Valor válido até 24/12/2026 · inclui a collab com @jacklinksbr e o uso por 12 meses",
+   "titulo": "Beef Bites no dia a dia de um <em>pai de gêmeos</em> que treina",
+   "abertura": "Sou o Gabriel, criador UGC do litoral de SP e pai de gêmeos. Treino CrossFit, nado e corro, e um snack de proteína que cabe na mochila é exatamente o que eu procuro depois do treino. Preparei 3 ideias para apresentar e experimentar o lançamento Beef Bites, já pensando no formato de collab com o perfil oficial da Jack Link's.",
+   "cor_marca": "#c8102e",
+   "ideias": [
+    {
+     "titulo": "Primeira mordida depois do CrossFit",
+     "descricao": "Termino o treino no box, abro o Beef Bites ainda suado e conto na hora o que achei do sabor e da textura. Reação sincera, de quem realmente precisa de proteína depois do treino.",
+     "referencia": {
+      "marca": "Nutrado",
+      "titulo": "Suplementação na rotina",
+      "youtube": "6zc-LsDemq8",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "Na mochila da natação e da corrida",
+     "descricao": "Mostro o snack saindo da mochila na volta da natação ou da corrida na orla, em cena de rotina, com a apresentação do produto e o que ele resolve no meu dia.",
+     "referencia": {
+      "marca": "Baduca Natação",
+      "titulo": "Aula de natação com professor",
+      "youtube": "dGPypfjNCBM",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "O lanche de proteína de um pai de gêmeos",
+     "descricao": "Provando o Beef Bites com os meninos por perto, na correria da tarde, mostrando como um snack proteico entra na vida real de uma família que treina junta.",
+     "referencia": {
+      "marca": "Cross Caraguá",
+      "titulo": "Dia de treino com os filhos",
+      "youtube": "J9BgrTvQS5s",
+      "creator": "gabriel"
+     }
+    }
+   ],
+   "intro_pacotes": "O vídeo inclui roteiro aprovado antes da gravação, legendas, <strong>até 2 rodadas de ajuste</strong> e <strong>12 meses de permanência no feed e uso em mídia paga</strong>, sem custo extra pela collab."
+  },
+  {
+   "slug": "dermalog",
+   "marca": "Dermalog",
+   "para_quem": "gabriel",
+   "tabela": "gabriel",
+   "validade": "24/12/2026",
+   "contato_nome": "Isabel",
+   "titulo": "Brazilian Tiger no dia a dia de um <em>pai de gêmeos</em> no litoral",
+   "abertura": "Sou o Gabriel, criador UGC do litoral de SP e pai de gêmeos. Moro perto da praia, treino CrossFit, nado e corro, e é nesse dia a dia, depois da praia e do treino, com cara de Natal e de verão, que quero mostrar o produto de vocês.",
+   "cor_marca": "#e07a1f",
+   "ideias": [
+    {
+     "titulo": "Depois da praia, com os meninos",
+     "descricao": "Volta da praia com os meninos, o produto entrando na rotina do banho e do fim de tarde. Cena de casa, natural, com cara de verão.",
+     "referencia": {
+      "marca": "Cross Caraguá",
+      "titulo": "Dia de treino com os filhos",
+      "youtube": "J9BgrTvQS5s",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "Pós-treino e pós-natação",
+     "descricao": "Termino o treino ou a natação e uso o produto no meu cuidado do dia a dia. Vídeo rápido, de quem pratica esporte o ano todo.",
+     "referencia": {
+      "marca": "Baduca Natação",
+      "titulo": "Aula de natação com professor",
+      "youtube": "dGPypfjNCBM",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "Natal e verão aqui em casa",
+     "descricao": "A rotina de fim de ano no litoral, com a família reunida, e o produto como parte do cuidado de quem passa o verão ao ar livre.",
+     "referencia": {
+      "marca": "Hurden",
+      "titulo": "Sabonete Rainforest Breeze",
+      "youtube": "nGeO3TjKH4M",
       "creator": "gabriel"
      }
     }
