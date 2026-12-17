@@ -171,6 +171,53 @@
      "12 meses de permanência no feed e uso em mídia paga, sem custo extra pela collab"
     ]
    }
+  ],
+  "gabriel_novo": [
+   {
+    "nome": "Vídeo avulso",
+    "preco": "R$ 250",
+    "argumento": "Para começar e testar",
+    "itens": [
+     "1 vídeo UGC editado",
+     "Roteiro aprovado antes da gravação",
+     "Até 2 rodadas de ajuste",
+     "6 meses de uso em anúncios"
+    ]
+   },
+   {
+    "nome": "3 vídeos",
+    "preco": "R$ 720",
+    "argumento": "R$ 240 por vídeo",
+    "itens": [
+     "3 vídeos UGC editados",
+     "Roteiro aprovado antes da gravação",
+     "Até 2 rodadas de ajuste",
+     "6 meses de uso em anúncios"
+    ]
+   },
+   {
+    "nome": "5 vídeos",
+    "preco": "R$ 1.150",
+    "recomendado": true,
+    "argumento": "R$ 230 por vídeo",
+    "itens": [
+     "5 vídeos UGC editados",
+     "Roteiro aprovado antes da gravação",
+     "Até 2 rodadas de ajuste",
+     "6 meses de uso em anúncios"
+    ]
+   },
+   {
+    "nome": "10 vídeos",
+    "preco": "R$ 2.200",
+    "argumento": "R$ 220 por vídeo",
+    "itens": [
+     "10 vídeos UGC editados",
+     "Roteiro aprovado antes da gravação",
+     "Até 2 rodadas de ajuste",
+     "6 meses de uso em anúncios"
+    ]
+   }
   ]
  },
  "marcas": [
@@ -1223,7 +1270,7 @@
    "slug": "dermalog",
    "marca": "Dermalog",
    "para_quem": "gabriel",
-   "tabela": "gabriel",
+   "tabela": "gabriel_novo",
    "validade": "24/12/2026",
    "contato_nome": "Isabel",
    "titulo": "Brazilian Tiger no dia a dia de um <em>pai de gêmeos</em> no litoral",
@@ -1234,9 +1281,9 @@
      "titulo": "Depois da praia, com os meninos",
      "descricao": "Volta da praia com os meninos, o produto entrando na rotina do banho e do fim de tarde. Cena de casa, natural, com cara de verão.",
      "referencia": {
-      "marca": "Cross Caraguá",
-      "titulo": "Dia de treino com os filhos",
-      "youtube": "J9BgrTvQS5s",
+      "marca": "Féruz",
+      "titulo": "Kit de cuidados masculinos",
+      "youtube": "KjmHwo6pR7Y",
       "creator": "gabriel"
      }
     },
@@ -1244,9 +1291,9 @@
      "titulo": "Pós-treino e pós-natação",
      "descricao": "Termino o treino ou a natação e uso o produto no meu cuidado do dia a dia. Vídeo rápido, de quem pratica esporte o ano todo.",
      "referencia": {
-      "marca": "Baduca Natação",
-      "titulo": "Aula de natação com professor",
-      "youtube": "dGPypfjNCBM",
+      "marca": "Niufiu",
+      "titulo": "Tratamento feito para mim",
+      "youtube": "oXdcMkf73ro",
       "creator": "gabriel"
      }
     },
@@ -1254,9 +1301,9 @@
      "titulo": "Natal e verão aqui em casa",
      "descricao": "A rotina de fim de ano no litoral, com a família reunida, e o produto como parte do cuidado de quem passa o verão ao ar livre.",
      "referencia": {
-      "marca": "Hurden",
-      "titulo": "Sabonete Rainforest Breeze",
-      "youtube": "nGeO3TjKH4M",
+      "marca": "Eles",
+      "titulo": "Tratamento prescrito para você",
+      "youtube": "m2YFCPoyIPU",
       "creator": "gabriel"
      }
     }
