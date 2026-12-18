@@ -1382,6 +1382,49 @@
      }
     }
    ]
+  },
+  {
+   "slug": "trinys",
+   "marca": "Trinys",
+   "para_quem": "dupla",
+   "tabela": "dupla",
+   "validade": "25/12/2026",
+   "contato_nome": "equipe da Trinys",
+   "titulo": "Trinys no dia a dia de um <em>casal que treina</em>",
+   "abertura": "Somos o Gabriel e a Stephany, casal de criadores UGC do litoral de SP e pais de gêmeos. Treinamos CrossFit juntos, entre box, corrida na orla e praia. Preparamos 3 ideias para mostrar a moda fitness da Trinys do nosso jeito.",
+   "cor_marca": "#C2185B",
+   "ideias": [
+    {
+     "titulo": "O look do treino no box",
+     "descricao": "A Stephany chega no box com a peça da Trinys, mostra o caimento nos movimentos do CrossFit e conta como se sente treinando com ela. Direto e sincero.",
+     "referencia": {
+      "marca": "ALLBRVE",
+      "titulo": "O look passou no teste?",
+      "youtube": "660inAtUuiw",
+      "creator": "stephany"
+     }
+    },
+    {
+     "titulo": "Do treino pra rua, sem trocar de roupa",
+     "descricao": "Sai do treino, leva os meninos pra escola e segue o dia com a mesma peça. A Stephany mostra como o look funciona no dia a dia de uma mãe que treina.",
+     "referencia": {
+      "marca": "Kaisan",
+      "titulo": "O look que te acompanha",
+      "youtube": "bvQzKu2s2Gk",
+      "creator": "stephany"
+     }
+    },
+    {
+     "titulo": "Presente de Natal pra quem treina",
+     "descricao": "O Gabriel e a Stephany montam uma sugestão de presente de Natal com peças da Trinys, direto da nossa mesa de casa, com os meninos por perto.",
+     "referencia": {
+      "marca": "Cross Caraguá",
+      "titulo": "Dia de treino com os filhos",
+      "youtube": "J9BgrTvQS5s",
+      "creator": "gabriel"
+     }
+    }
+   ]
   }
  ],
  "whatsapp": {
