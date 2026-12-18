@@ -1339,6 +1339,49 @@
      }
     }
    ]
+  },
+  {
+   "slug": "podkombucha",
+   "marca": "Pod Kombucha",
+   "para_quem": "dupla",
+   "tabela": "dupla",
+   "validade": "24/12/2026",
+   "contato_nome": "equipe da Pod",
+   "titulo": "Pod Kombucha no dia a dia de uma <em>família que treina</em>",
+   "abertura": "Somos o Gabriel e a Stephany, casal de criadores UGC do litoral de SP e pais de gêmeos. Treinamos CrossFit juntos e moramos perto da praia, então uma bebida gelada depois do treino entra fácil na nossa rotina. Preparamos 3 ideias para mostrar a Pod do nosso jeito.",
+   "cor_marca": "#7A9A1A",
+   "ideias": [
+    {
+     "titulo": "Depois do treino no box",
+     "descricao": "Terminamos o CrossFit e abrimos uma Pod gelada ainda no box, com a primeira reação sincera de quem acabou de treinar. Rotina curta e direta.",
+     "referencia": {
+      "marca": "Strongest Supplements",
+      "titulo": "Treino com energia compartilhada",
+      "youtube": "Ae_DrkoeIjg",
+      "creator": "stephany"
+     }
+    },
+    {
+     "titulo": "No gramado da praia com os meninos",
+     "descricao": "Fim de tarde no gramado da praia, a Pod saindo da mochila e os gêmeos por perto. Cena de verão de uma família que passa o dia ao ar livre.",
+     "referencia": {
+      "marca": "Cross Caraguá",
+      "titulo": "Dia de treino com os filhos",
+      "youtube": "J9BgrTvQS5s",
+      "creator": "gabriel"
+     }
+    },
+    {
+     "titulo": "A bebida do nosso dia a dia",
+     "descricao": "A Stephany mostra a Pod entrando na rotina da manhã e do pós-treino, e o Gabriel conta como encaixa na mesa de casa. Dois olhares sobre o mesmo produto.",
+     "referencia": {
+      "marca": "Jui",
+      "titulo": "Refri sem peso na consciência",
+      "youtube": "5p9ms-hJ7hU",
+      "creator": "stephany"
+     }
+    }
+   ]
   }
  ],
  "whatsapp": {
